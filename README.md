@@ -16,14 +16,12 @@
 ## 📌 Datos de la Investigación
 
 - **Código de Tesis:** T3
-- **Título de la Tesis:** Modelo híbrido multilingüe basado en XLM-RoBERTa y Máquinas de Vectores de Soporte para la detección de phishing en entornos universitarios.
+- **Título de la Tesis:** Desarrollo y Evaluación de un Pipeline Híbrido Cross-Lingual basado en Transformers Multilingües y Algoritmos de Machine Learning para la Detección de Correos Phishing en Entornos Universitarios con Aplicación en la FISI – UNMSM.
 - **Tesista:** Cárdenas Cacha, Aldair *(verificar nombres completos)*
 - **Asesor de Tesis:** Mg. Daniel Quinto Pazce
 - **Sección de Clase:** G6 (2026-II)
 - **Comité Evaluador de Expertos (Diseño de Validación):**
-  1. **Dr. Cesar Augusto Angulo Calderon** (FISI – UNMSM, DACC)
-  2. **Mg. Heddy Liliana Colca García** (FISI – UNMSM)
-  3. **Ing. Gelber Christian Uscuchagua Flores** (FISI – UNMSM)
+  1. **Ing. Gelber Christian Uscuchagua Flores** (FISI – UNMSM)
 
 ---
 
@@ -52,6 +50,20 @@ El sistema aprovecha un corpus real masivo en inglés (`18,000` registros de **C
 ```
 
 ## 📊 Cuadros Comparativos de Evidencia Empírica
+
+### 0. Trazabilidad, Deduplicación y Partición del Corpus (Sin Fuga de Datos)
+
+Consolidación auditada de tres corpus públicos verificables (depurados mediante hash exacto **MD5** y filtrado semántico de casi-duplicados con similitud coseno $\cos < 0.80$) más un conjunto institucional aislado para validación *zero-shot*:
+
+| Partición / Rol | Fuente(s) de Datos | Idioma | Registros Brutos | Purgados (MD5 / $\cos \ge 0.80$) | Registros Limpios | Phishing (1) | HAM (0) | Uso en el Pipeline |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **`train_en`** | CEAS-2008 (*Spam/Phishing Challenge*) | EN | 28,000+ | Muestreo estratificado | **18,000** | 9,000 | 9,000 | Base de transferencia *cross-lingual* |
+| **`train_es`** | SpaPhish v5 + SpearPhishMX v2 | ES | 4,401 *(combinado)* | 3 MD5 + 1,556 $\cos \ge 0.80$ | **2,242** | 1,741 | 501 | Pool de adaptación local ($k$-samples) |
+| **`test_es`** | SpaPhish v5 + SpearPhishMX v2 | ES | *(Partición ciega fija)* | Control cruzado MD5 = 0 | **600** | 300 | 300 | Prueba ciega real balanceada |
+| **`consistencia_fisi`** | FISI-UNMSM Sintético (`76` plantillas) | ES | 200 | 100 % aislado | **200** | 100 | 100 | Prueba ciega institucional *Zero-Shot* |
+| **Total Consolidado** | **4 fuentes (3 reales + 1 institucional)** | **EN/ES** | — | **1,559 duplicados ES purgados** | **21,042** | **11,141** | **9,901** | **`20,842` reales + `200` FISI aislados** |
+
+> **Nota de trazabilidad:** Del total de `2,842` correos reales únicos en español (`2,242 train_es` + `600 test_es`), **`1,864`** provienen de *SpearPhishMX v2* (`DOI: 10.17632/h4bxjk84jb.2`) y **`978`** de *SpaPhish v5* (`DOI: 10.17632/hz2d6gz7pc.5`). Ningún correo de `consistencia_fisi` intervino en el entrenamiento ni en el escalamiento.
 
 ### 1. Benchmark de Clasificadores y Pooling en Prueba Ciega Real ($n = 600$)
 
@@ -177,12 +189,9 @@ python scripts/auditoria_latencia_optimizada.py
 ```
 ### 3. Desplegar la interfaz gráfica demostrativa (Streamlit)
 ```bash
-Video Demostrativo
-Puedes visualizar la demostración en vivo del prototipo funcional, incluyendo la explicación técnica de las subsanaciones y la evaluación interactiva en tiempo real en la interfaz de Streamlit, en el siguiente enlace:
-
-🎥 Ver Video de Demostración del Prototipo en Google Drive(Nota: https://drive.google.com/file/d/1drTNcVc0jmHbe5qzodSNt57JXcnlXlYB/view?usp=sharing).
+streamlit run app.py.
 ```
-### 3. Video Demostrativo
+### 4. Video Demostrativo
 ```bash
 
 Video Demostrativo
