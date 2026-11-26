@@ -1,0 +1,2 @@
+Escenario FISI (Prueba Ciega n=200),F1-Phishing,Macro-F1,Precision,Recall,FPR,ROC-AUC,TP,FN,TN,FP
+Transferencia Real (CEAS+SpaPhish+SpearPhishMX -> FISI Zero-Shot),0.9417,0.9399,0.9151,0.97,0.09,0.9908,97,3,91,9

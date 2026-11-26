@@ -6,142 +6,148 @@ import pandas as pd
 SEED = 42
 random.seed(SEED)
 
-print("=" * 80)
-print("⚙️ GENERADOR SINTÉTICO DIVERSO DE CORREOS FISI-UNMSM (GARANTÍA DE UNICIDAD)")
-print("=" * 80)
+print("=" * 85)
+print("⚙️ GENERADOR DE ADAPTACIÓN INSTITUCIONAL DISJUNTA FISI-UNMSM (n=100)")
+print("=" * 85)
+
+# 1. Verificar que el conjunto de prueba ciega FISI (n=200) esté intacto
+ruta_test_fisi = "data/raw/fisi_synthetic_200.csv"
+if not os.path.exists(ruta_test_fisi):
+    raise FileNotFoundError(f"No se encontró {ruta_test_fisi}. Asegúrate de tenerlo en data/raw/.")
+
+df_fisi_test = pd.read_csv(ruta_test_fisi, encoding="utf-8")
+asuntos_test_existentes = set(df_fisi_test['asunto'].astype(str).str.strip().str.lower())
+cuerpos_test_existentes = set(df_fisi_test['cuerpo'].astype(str).str.strip().str.lower())
+
+print(f"🔒 Conjunto de Prueba Ciega FISI preservado: {len(df_fisi_test)} registros ({ruta_test_fisi})")
 
 # ------------------------------------------------------------------------------
-# DICCIONARIOS DE DIVERSIDAD (AMPLIADOS)
+# DICCIONARIOS DISJUNTOS EXCLUSIVOS PARA ADAPTACIÓN FEW-SHOT (n=100)
+# Temas distintos al test: SUM, Correo @unmsm.edu.pe, Moodle/Aula Virtual, Biblioteca
 # ------------------------------------------------------------------------------
 
-SALUDOS = [
-    "Estimado estudiante de la FISI,", "Estimada comunidad académica,", "Atención miembro de la UNMSM,",
-    "Estimado docente de la Escuela Profesional de Ingeniería de Software,", "Estimado usuario del correo @unmsm.edu.pe,",
-    "Estimado(a) participante del evento,", "A la comunidad universitaria FISI,", "Estimado egresado de la facultad,"
+SALUDOS_ADAPT = [
+    "Estimado(a) alumno(a) de la FISI,",
+    "Distinguido(a) integrante de la comunidad universitaria,",
+    "Estimado usuario del ecosistema digital UNMSM,",
+    "Atención estudiante matriculado en el semestre 2026-II,",
+    "Estimado(a) investigador(a) y docente FISI,"
 ]
 
-ENTIDADES = [
-    "la Decanatura de la FISI", "la Dirección Académica de la Escuela de Ingeniería de Software",
-    "el DACC (Departamento Académico de Computación)", "el Comité de Grados y Títulos",
-    "el Laboratorio de Inteligencia Artificial y Robótica", "la Unidad de Posgrado de la FISI",
-    "el Centro de Cómputo e Informática UNMSM", "la Coordinación del Registro de Matrícula y Actas"
+ENTIDADES_ADAPT = [
+    "la Oficina General de Tecnologías de la Información (OGTI - UNMSM)",
+    "la Administración del Sistema Único de Matrícula (SUM)",
+    "la Coordinación del Aula Virtual Moodle FISI",
+    "el Sistema de Bibliotecas y Repositorio Institucional UNMSM",
+    "la Unidad de Soporte de Identidad Digital @unmsm.edu.pe"
 ]
 
-ACCIONES_PHISH = [
-    "ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:",
-    "informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:",
-    "ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:",
-    "comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:",
-    "ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:"
+ASUNTOS_PHISH_ADAPT = [
+    "[SUM UNMSM] Bloqueo preventivo de matrícula por validación pendiente",
+    "[CORREO @unmsm.edu.pe] Migración obligatoria de buzón institucional",
+    "[AULA VIRTUAL FISI] Suspensión de acceso a cursos virtuales 2026-II",
+    "[BIBLIOTECA UNMSM] Regularización de multa pendiente para evitar retención",
+    "[IDENTIDAD DIGITAL] Renueve su token de autenticación institucional hoy"
 ]
 
-URLS_PHISH = [
-    "http://unmsm-verificacion-portal.net/login-fisi",
-    "http://sum-unmsm-actualizacion.com/credenciales",
-    "http://seguridad-fisi-unmsm.org/validar-cuenta",
-    "http://becas-certificacion-unmsm.cloud/registro",
-    "http://portal-actas-fisi2026.info/login"
+ACCIONES_PHISH_ADAPT = [
+    "ha programado la desactivación temporal de su cuenta @unmsm.edu.pe en 24 horas. Confirme su identidad institucional ingresando al siguiente enlace seguro:",
+    "detectó un conflicto de sincronización en su ficha de matrícula del SUM. Valide su usuario y clave en el portal externo de respaldo:",
+    "requiere que actualice su contraseña del Aula Virtual Moodle antes del cierre del servidor. Complete la verificación aquí:",
+    "informa que su acceso a bases de datos IEEE y Scopus será revocado por falta de validación. Reactive su perfil en la siguiente dirección:",
+    "emitió una notificación de seguridad por inicio de sesión desde una ubicación desconocida. Cancele la alerta ingresando inmediatamente a:"
 ]
 
-FIRMAS = [
-    "Atentamente,\nOficina de Infraestructura Tecnológica FISI - UNMSM",
-    "Saludos cordiales,\nComité Director del DACC - UNMSM",
-    "Atte.\nUnidad de Soporte Técnico y Redes FISI",
-    "Atentamente,\nDirección de la EP de Ingeniería de Software - UNMSM"
+URLS_PHISH_ADAPT = [
+    "http://validacion-sum-unmsm.net/acceso",
+    "http://migracion-correo-unmsm.org/login",
+    "http://aula-virtual-fisi-soporte.com/verificar",
+    "http://ogti-unmsm-seguridad.info/token",
+    "http://biblioteca-unmsm-renovar.cloud/perfil"
 ]
 
-ASUNTOS_PHISH_BASE = [
-    "[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta",
-    "[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe",
-    "[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II",
-    "[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró",
-    "[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI"
+ASUNTOS_HAM_ADAPT = [
+    "Cronograma oficial de matrícula extemporánea y rectificación 2026-II",
+    "Capacitación gratuita en uso de bases de datos IEEE Xplore y Scopus",
+    "Mantenimiento programado del Aula Virtual Moodle este domingo",
+    "Publicación de sílabos y horarios oficiales de la EP Ingeniería de Sistemas",
+    "Invitación a charla informativa sobre movilidad académica internacional"
 ]
 
-ASUNTOS_HAM_BASE = [
-    "Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM",
-    "Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software",
-    "Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM",
-    "Aviso del DACC: Horarios de atención y laboratorios académicos 2026",
-    "[Software Innovation Day] Confirmación de registro para presentación de proyectos"
+CUERPOS_HAM_ADAPT = [
+    "Se comunica a los estudiantes de pregrado que el calendario oficial para realizar trámites de rectificación de matrícula a través del portal regular del SUM ya se encuentra publicado en la web de la facultad.",
+    "El Sistema de Bibliotecas invita a toda la comunidad de la FISI a participar en el taller virtual sobre búsqueda bibliográfica y gestores de referencias para tesis de pregrado.",
+    "Informamos que se realizará una ventana de mantenimiento preventivo en los servidores del Aula Virtual durante la madrugada del domingo. No se requiere ninguna acción por parte de los usuarios.",
+    "La Dirección de Escuela pone a disposición de los alumnos los sílabos actualizados de las asignaturas obligatorias y electivas correspondientes al presente ciclo académico."
 ]
 
-CUERPOS_HAM_BASE = [
-    "Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.",
-    "Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.",
-    "El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.",
-    "Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos."
+FIRMAS_ADAPT = [
+    "Atentamente,\nOficina de Soporte Digital - FISI UNMSM",
+    "Saludos cordiales,\nAdministración de Plataformas Académicas UNMSM",
+    "Atte.\nCoordinación Académica de Pregrado - FISI"
 ]
 
 # ------------------------------------------------------------------------------
-# BUCLE DE GENERACIÓN CON VERIFICADOR DE UNICIDAD (HASH MD5)
+# GENERACIÓN DE 100 REGISTROS ÚNICOS (50 PHISHING + 50 HAM)
 # ------------------------------------------------------------------------------
+correos_adapt = []
+hashes_reg = set()
+asuntos_reg = set()
+cuerpos_reg = set()
 
-correos_generados = []
-hashes_registrados = set()
-asuntos_registrados = set()
-cuerpos_registrados = set()
+total_adapt = 100
+phish_n = 0
+ham_n = 0
 
-total_objetivo = 200
-phish_count = 0
-ham_count = 0
+while len(correos_adapt) < total_adapt:
+    es_phish = 1 if len(correos_adapt) % 2 == 0 else 0
+    saludo = random.choice(SALUDOS_ADAPT)
+    entidad = random.choice(ENTIDADES_ADAPT)
+    firma = random.choice(FIRMAS_ADAPT)
 
-print("⏳ Generando 200 correos sintéticos únicos...")
-
-intentos = 0
-while len(correos_generados) < total_objetivo:
-    intentos += 1
-    es_phishing = 1 if len(correos_generados) % 2 == 0 else 0
-    
-    saludo = random.choice(SALUDOS)
-    entidad = random.choice(ENTIDADES)
-    firma = random.choice(FIRMAS)
-    
-    if es_phishing == 1:
-        phish_count += 1
-        asunto_base = random.choice(ASUNTOS_PHISH_BASE)
-        asunto = f"{asunto_base} #{phish_count:03d}"  # Garantiza variabilidad única en el asunto
-        accion = random.choice(ACCIONES_PHISH)
-        url = random.choice(URLS_PHISH)
-        cuerpo = f"{saludo}\n\nSe le informa que {entidad} {accion}\n{url}\n\n{firma}"
-        id_correo = f"ES_FISI_PHISH_{phish_count:03d}"
+    if es_phish == 1:
+        phish_n += 1
+        asunto = f"{random.choice(ASUNTOS_PHISH_ADAPT)} (Ref. A-{phish_n:03d})"
+        accion = random.choice(ACCIONES_PHISH_ADAPT)
+        url = random.choice(URLS_PHISH_ADAPT)
+        cuerpo = f"{saludo}\n\n{entidad} {accion}\n{url}\n\n{firma}"
+        id_correo = f"ES_FISI_ADAPT_PHISH_{phish_n:03d}"
     else:
-        ham_count += 1
-        asunto_base = random.choice(ASUNTOS_HAM_BASE)
-        asunto = f"{asunto_base} - Edición #{ham_count:03d}"  # Garantiza variabilidad única en el asunto
-        cuerpo_base = random.choice(CUERPOS_HAM_BASE)
-        cuerpo = f"{saludo}\n\n{entidad} comunica lo siguiente:\n{cuerpo_base}\n\n{firma}"
-        id_correo = f"ES_FISI_HAM_{ham_count:03d}"
-        
-    texto_concatenado = f"{asunto} {cuerpo}".strip().lower()
-    hash_md5 = hashlib.md5(texto_concatenado.encode('utf-8')).hexdigest()
-    
-    # CONTROL ESTRICTO DE UNICIDAD (Evita duplicados exactos y traslapes)
-    if hash_md5 not in hashes_registrados and asunto not in asuntos_registrados and cuerpo not in cuerpos_registrados:
-        hashes_registrados.add(hash_md5)
-        asuntos_registrados.add(asunto)
-        cuerpos_registrados.add(cuerpo)
-        
-        correos_generados.append({
+        ham_n += 1
+        asunto = f"{random.choice(ASUNTOS_HAM_ADAPT)} (Aviso A-{ham_n:03d})"
+        cuerpo_base = random.choice(CUERPOS_HAM_ADAPT)
+        cuerpo = f"{saludo}\n\n{entidad} informa:\n{cuerpo_base}\n\n{firma}"
+        id_correo = f"ES_FISI_ADAPT_HAM_{ham_n:03d}"
+
+    txt_norm = f"{asunto} {cuerpo}".strip().lower()
+    h_md5 = hashlib.md5(txt_norm.encode("utf-8")).hexdigest()
+
+    if (
+        h_md5 not in hashes_reg
+        and asunto.lower() not in asuntos_reg
+        and cuerpo.lower() not in cuerpos_reg
+        and asunto.lower() not in asuntos_test_existentes
+        and cuerpo.lower() not in cuerpos_test_existentes
+    ):
+        hashes_reg.add(h_md5)
+        asuntos_reg.add(asunto.lower())
+        cuerpos_reg.add(cuerpo.lower())
+        correos_adapt.append({
             "id_correo": id_correo,
             "asunto": asunto,
             "cuerpo": cuerpo,
             "idioma": "es",
-            "etiqueta": es_phishing,
-            "origen": "FISI-Synthetic"
+            "etiqueta": es_phish,
+            "origen": "FISI-Adaptation-100"
         })
 
-df_fisi_nuevo = pd.DataFrame(correos_generados)
+df_adapt = pd.DataFrame(correos_adapt)
+os.makedirs("data/processed", exist_ok=True)
+df_adapt.to_csv("data/processed/fisi_adaptation_100.csv", index=False, encoding="utf-8")
+df_fisi_test.to_csv("data/processed/fisi_consistencia_test.csv", index=False, encoding="utf-8")
 
-os.makedirs("data/raw", exist_ok=True)
-df_fisi_nuevo.to_csv("data/raw/fisi_synthetic_200.csv", index=False)
-
-print("-" * 80)
-print(f"✅ Proceso completado exitosamente tras {intentos} iteraciones.")
-print(f"📊 Registros sintéticos FISI generados: {len(df_fisi_nuevo)}")
-print(f"   • Correos Phishing (etiqueta 1): {(df_fisi_nuevo['etiqueta'] == 1).sum()}")
-print(f"   • Correos Ham (etiqueta 0): {(df_fisi_nuevo['etiqueta'] == 0).sum()}")
-print(f"   • Asuntos 100% únicos: {df_fisi_nuevo['asunto'].nunique()}")
-print(f"   • Cuerpos 100% únicos: {df_fisi_nuevo['cuerpo'].nunique()}")
-print("💾 Archivo actualizado guardado en 'data/raw/fisi_synthetic_200.csv'")
-print("=" * 80)
+print("-" * 85)
+print(f"✅ Conjunto de Adaptación FISI generado: {len(df_adapt)} registros -> 'data/processed/fisi_adaptation_100.csv'")
+print(f"   • Phishing (1): {(df_adapt['etiqueta'] == 1).sum()} | Ham (0): {(df_adapt['etiqueta'] == 0).sum()}")
+print(f"   • Solapamiento con Prueba Ciega FISI (n=200): 0 registros (100% disjunto)")
+print("=" * 85)

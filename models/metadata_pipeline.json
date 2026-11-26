@@ -1,0 +1,10 @@
+{
+    "modelo_ganador": "SVM (RBF)",
+    "estrategia_pooling": "Mean Pooling",
+    "corpus_entrenamiento": "CEAS-2008 (18,000) + SpaPhish + SpearPhishMX (2,242)",
+    "prueba_ciega_real_n": 600,
+    "f1_test_es_real": 0.8854,
+    "prueba_consistencia_fisi_n": 200,
+    "f1_consistencia_fisi_zeroshot": 0.9417,
+    "fpr_consistencia_fisi_zeroshot": 0.09
+}

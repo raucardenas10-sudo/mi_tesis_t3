@@ -1,1401 +1,1096 @@
 ﻿id_correo,asunto,cuerpo,idioma,etiqueta,origen
-ES_FISI_PHISH_001,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #001,"Estimada comunidad académica,
+ES_FISI_PHISH_096,Observación de formato en borrador de tesis - Unidad de Grados,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Decanatura de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
+Su trámite de obtención de título profesional caducará en 48 horas si no confirma la recepción de los dictámenes favorables en la mesa de partes digital:
+https://mesadepartes-fisi.info/dictamen
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_001,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #001,"Estimada comunidad académica,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_016,Cambio de protocolo SSH en laboratorios remotos UNMSM,"A la comunidad académica de la FISI,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_002,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #002,"Estimada comunidad académica,
-
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://unmsm-verificacion-portal.net/login-fisi
+La Administración de Redes de la FISI renovará los certificados SSL de la VPN institucional este fin de semana. Descargue el nuevo perfil e ingrese sus credenciales en:
+https://vpn-redes-fisi.net/certificado
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_002,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #002,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_031,Aviso de entrega fallida de certificado físico UNMSM,"Estimado(a) miembro de la comunidad FISI,
 
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Se ha recibido un oficio dirigido a su persona en la Mesa de Partes Virtual de la facultad. Visualice el cargo de recepción ingresando a:
+http://casillero-electronico-unmsm.net/notificacion
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_059,Convocatoria al club de programación competitiva FISI-UNMSM,"Estimado usuario institucional,
+
+El Club de Programación Competitiva invita a todos los alumnos apasionados por los algoritmos y estructuras de datos a sus sesiones semanales de entrenamiento con miras a las competencias regionales ICPC.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_029,Cronograma oficial de matrícula regular y rectificación 2026-II,"Estimado(a) miembro de la comunidad FISI,
+
+Se recuerda a la comunidad estudiantil que el plazo para tramitar el retiro parcial de asignaturas vence este viernes a las 17:00 horas. Los requisitos y formatos se encuentran disponibles en la sección de trámites académicos del portal oficial.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_016,Convocatoria al programa de tutoría académica y acompañamiento estudiantil,"A la comunidad académica de la FISI,
+
+La Oficina de Bienestar Universitario informa que la Clínica Universitaria realizará una jornada de atención médica preventiva, despistaje oftalmológico y vacunación en la explanada de la facultad este viernes en el turno mañana.",es,0,FISI-Synthetic
+ES_FISI_PHISH_070,Alerta de cargo duplicado en pasarela de pagos UNMSM,"Atención comunidad universitaria UNMSM,
+
+Detectamos un intento de cobro duplicado asociado a su perfil de pagos universitarios. Cancele la transacción no reconocida ingresando inmediatamente a:
+http://tesoreria-unmsm-extornos.net/solicitud
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_071,Requisitos para la convalidación de prácticas preprofesionales 2026,"Estimado estudiante,
+
+Este miércoles se desarrollará el encuentro virtual entre representantes de recursos humanos de empresas tecnológicas y estudiantes de los últimos años, donde se brindarán recomendaciones para entrevistas técnicas.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_003,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #003,"Estimado estudiante de la FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_075,Resultados de evaluación socioeconómica para comedor universitario,"Estimado usuario institucional,
 
-Se le informa que el DACC (Departamento Académico de Computación) ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_003,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #003,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_004,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #004,"Estimada comunidad académica,
-
-Se le informa que la Unidad de Posgrado de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://unmsm-verificacion-portal.net/login-fisi
+Se comunica a los estudiantes de los primeros ciclos que ya pueden solicitar la asignación de un docente tutor para recibir orientación académica durante el semestre. Las coordinaciones se realizan directamente en la oficina de bienestar.
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_004,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #004,"Estimado egresado de la facultad,
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_046,Trámite de duplicado y activación de Carné Universitario 2026,"Estimado(a) miembro de la comunidad FISI,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_005,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #005,"Estimado(a) participante del evento,
-
-Se le informa que el Comité de Grados y Títulos informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Registra un préstamo vencido en el Sistema de Bibliotecas UNMSM que generará bloqueo de matrícula si no se regulariza hoy. Consulte el estado y detalle de sanción en:
+https://bienestar-unmsm.info/entrega-carne",es,1,FISI-Synthetic
+ES_FISI_PHISH_067,Preselección confirmada: Beca de Movilidad Estudiantil Alianza del Pacífico,"Existe un abono retenido correspondiente al apoyo de conectividad estudiantil. Actualice sus credenciales de acceso para liberar la transferencia en el portal:
+http://vri-estimulos-unmsm.net/abono-tesistas
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_005,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #005,"Estimada comunidad académica,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_083,Cronograma oficial de matrícula regular y rectificación 2026-II,"Estimado(a) miembro de la comunidad FISI,
 
-el Comité de Grados y Títulos comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Ya se encuentra disponible la programación horaria actualizada para los cursos obligatorios y electivos del ciclo. En caso de cruce horario justificado, deberán presentar su solicitud formal dirigida a su dirección de escuela.
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_006,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #006,"Estimado egresado de la facultad,
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_066,Charla informativa sobre modalidades de titulación en la FISI,"Estimado usuario institucional,
 
-Se le informa que la Unidad de Posgrado de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
+Se hace de conocimiento público el listado de expedientes de grado académico de bachiller aprobados en la última sesión ordinaria del Consejo de Facultad, los cuales pasan a Secretaría General para la emisión del diploma.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_006,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #006,"Estimado usuario del correo @unmsm.edu.pe,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_079,Advertencia de depuración automática de archivos en Drive institucional,"Estimado(a) miembro de la comunidad FISI,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Su cuenta presenta archivos temporales excedentes que comprometen la sincronización de su correo académico. Autorice la limpieza y conservación de datos mediante el siguiente portal:
+http://workspace-unmsm-cuota.com/ampliar
 
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_007,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #007,"Atención miembro de la UNMSM,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_007,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #007,"Estimado(a) participante del evento,
-
-la Decanatura de la FISI comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_087,Nuevas adquisiciones bibliográficas en la Biblioteca de la FISI,"Se convoca a los tesistas de pregrado y posgrado a la sesión demostrativa sobre citación académica bajo normas APA e IEEE utilizando herramientas de gestión bibliográfica. No requiere inscripción previa.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_008,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #008,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_078,Fechas de retiro de curso y reserva de matrícula - Semestre 2026-II,"Atención comunidad universitaria UNMSM,
 
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+La Dirección Académica de la Escuela Profesional de Ingeniería de Software informa que las solicitudes de rectificación de matrícula se recibirán únicamente a través del Módulo de Atención de Trámites (MAT) dentro de las fechas establecidas en el calendario académico.
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_008,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #008,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_057,Alerta de autenticación: Su clave del SUM caduca hoy,"Estimado estudiante,
 
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Se notifica a los usuarios del portal académico UNMSM que deben sincronizar sus credenciales tras la migración de servidores de base de datos. Complete el formulario de verificación institucional aquí:
+http://seguridad-informatica-unmsm.com/token
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_009,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #009,"Estimado usuario del correo @unmsm.edu.pe,
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_053,Inicio de inscripciones: Cursos libres de extensión universitaria CERSEU,"A la comunidad académica de la FISI,
 
-Se le informa que el DACC (Departamento Académico de Computación) ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Los talleres estudiantiles organizan un ciclo de sesiones prácticas sobre control de versiones con Git, flujos de trabajo colaborativo y despliegue en entornos Linux dirigido a estudiantes de primeros ciclos.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_009,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #009,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_083,Actualización de credenciales institucionales requerida antes de las 23:59,"Atención comunidad universitaria UNMSM,
 
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Se notifica a los usuarios del portal académico UNMSM que deben sincronizar sus credenciales tras la migración de servidores de base de datos. Complete el formulario de verificación institucional aquí:
+http://portal-academico-unmsm.org/renovar-sum
 
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_010,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #010,"Estimado egresado de la facultad,
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_069,Suspensión programada de acceso al Sistema Único de Matrícula,"Estimado alumno, la Oficina General de Informática detectó que su contraseña del SUM cumple el periodo máximo de vigencia. Para evitar la restricción temporal durante la matrícula extemporánea, valide su identidad en el enlace seguro:
+http://portal-academico-unmsm.org/renovar-sum",es,1,FISI-Synthetic
+ES_FISI_HAM_025,Nuevas adquisiciones bibliográficas en la Biblioteca de la FISI,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_010,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #010,"A la comunidad universitaria FISI,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_011,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #011,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Decanatura de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_011,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #011,"Estimada comunidad académica,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_012,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #012,"Estimado estudiante de la FISI,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Informamos a docentes y alumnos que ya se encuentran catalogados y disponibles para préstamo a domicilio los nuevos ejemplares sobre arquitectura de microservicios, ingeniería de requisitos y aprendizaje profundo.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_012,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #012,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_017,Aviso de seguridad: Renovación obligatoria de contraseña en el SUM,"Estimado estudiante,
 
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Estimado alumno, la Oficina General de Informática detectó que su contraseña del SUM cumple el periodo máximo de vigencia. Para evitar la restricción temporal durante la matrícula extemporánea, valide su identidad en el enlace seguro:
+https://sum-unmsm-soporte.net/verificacion-clave
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_049,Requisitos para la convalidación de prácticas preprofesionales 2026,"Estimado(a) miembro de la comunidad FISI,
+
+Se recuerda a los estudiantes que realizan prácticas preprofesionales que deben presentar su plan de actividades y carta de aceptación dentro de los primeros quince días hábiles para proceder con el registro oficial.
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_013,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #013,"Estimado(a) participante del evento,
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_094,Actualización de certificado VPN para acceso a servidores FISI,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Su usuario en el servidor de prácticas de Inteligencia Artificial registra consumo anómalo de GPU y será suspendido. Justifique su actividad académica iniciando sesión en:
+http://azure-educativo-unmsm.info/canjear
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_013,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #013,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_066,Actualización de fotografía digital para carné universitario,"Para mantener activo su acceso remoto a las bibliotecas virtuales IEEE Xplore y ScienceDirect desde fuera del campus, renueve su afiliación institucional en:
+http://acceso-remoto-scopus-unmsm.org/renovar",es,1,FISI-Synthetic
+ES_FISI_PHISH_061,Solicitud de conformidad de promedio ponderado en sistema,"A la comunidad académica de la FISI,
 
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+La Coordinación Académica informa que un docente ha cargado una rectificación de calificación en su registro del semestre 2026-II. Revise el detalle y firme la conformidad digital en:
+https://rectificacion-sum-unmsm.com/conformidad
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_085,Publicación de acta rectificatoria de notas - Periodo 2026-II,"A la comunidad académica de la FISI,
+
+Tiene una observación pendiente de subsanación en su récord académico que impide generar su constancia de matrícula. Descargue el reporte adjunto en línea desde:
+https://rectificacion-sum-unmsm.com/conformidad
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_014,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #014,"Estimada comunidad académica,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_068,Bloqueo de matrícula por encuesta estudiantil inconclusa,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
+Se ha extendido por 12 horas el acceso al módulo de evaluación docente para alumnos de Ingeniería de Software y Sistemas. Registre su encuesta aquí:
+http://calidad-academica-unmsm.net/encuesta
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_014,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #014,"Estimado egresado de la facultad,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_026,Comunicado oficial sobre atención administrativa por feriado largo,"Atención comunidad universitaria UNMSM,
 
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+La Oficina de Seguridad y Vigilancia recuerda a todos los miembros de la comunidad universitaria portar su carné universitario o fotocheck institucional vigente al momento de ingresar por las puertas peatonales de la Ciudad Universitaria.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_033,Convocatoria al programa de tutoría académica y acompañamiento estudiantil,"Estimado estudiante,
+
+Se comunica a los estudiantes de los primeros ciclos que ya pueden solicitar la asignación de un docente tutor para recibir orientación académica durante el semestre. Las coordinaciones se realizan directamente en la oficina de bienestar.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_010,Trámite de duplicado y activación de Carné Universitario 2026,"A la comunidad académica de la FISI,
+
+Para mantener activo su acceso remoto a las bibliotecas virtuales IEEE Xplore y ScienceDirect desde fuera del campus, renueve su afiliación institucional en:
+https://biblioteca-central-unmsm.com/multas
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_019,Subvención económica extraordinaria para tesistas de Ingeniería,"A la comunidad académica de la FISI,
+
+Felicitaciones, su código de estudiante figura en el padrón de preseleccionados para el programa de intercambio académico 2027-I. Complete su ficha socioeconómica y datos bancarios en:
+https://becas-movilidad-unmsm.com/postulacion
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_056,Vencimiento de plazo para levantamiento de observaciones de tesis,"Estimado estudiante,
+
+Se ha emitido la resolución decanal que designa a su jurado evaluador de tesis. Para descargar el acta y coordinar la fecha de sustentación, autentíquese en:
+https://mesadepartes-fisi.info/dictamen
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_015,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #015,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_076,Suspensión de cuenta en clúster de cómputo e IA,"Estimado estudiante,
 
-Se le informa que el Comité de Grados y Títulos ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://becas-certificacion-unmsm.cloud/registro
+Su usuario en el servidor de prácticas de Inteligencia Artificial registra consumo anómalo de GPU y será suspendido. Justifique su actividad académica iniciando sesión en:
+http://cluster-ia-fisi.com/verificar-usuario
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_015,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #015,"Estimado egresado de la facultad,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_051,Charla informativa sobre modalidades de titulación en la FISI,"Estimado(a) miembro de la comunidad FISI,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+La Unidad de Grados y Títulos publica la relación de sustentaciones públicas programadas para la presente semana en la sala de grados. El ingreso es libre para toda la comunidad universitaria manteniendo el debido silencio.",es,0,FISI-Synthetic
+ES_FISI_HAM_005,Horario extendido de salas de lectura por semana de exámenes parciales,"A la comunidad académica de la FISI,
+
+La Biblioteca de la Facultad de Ingeniería de Sistemas e Informática invita a los estudiantes de los últimos ciclos al taller práctico sobre estrategias de búsqueda científica en bases de datos indexadas, a realizarse este miércoles vía Google Meet.",es,0,FISI-Synthetic
+ES_FISI_HAM_036,Invitación: Feria de Proyectos de Software e Innovación Tecnológica FISI,"Estimado usuario institucional,
+
+Nos complace invitar a estudiantes, docentes y egresados a participar en la edición anual de la Feria de Proyectos de Software de la FISI, que se llevará a cabo en el auditorio principal de la facultad este jueves desde las 9:00 a. m.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_038,Seminario abierto sobre gestión ágil de proyectos con Scrum y Kanban,"Estimado usuario institucional,
+
+Se invita a la comunidad estudiantil al seminario abierto sobre marcos de trabajo ágiles aplicados a proyectos reales de ingeniería de software, a cargo de egresados con experiencia en liderazgo técnico.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_065,Mantenimiento preventivo de red eléctrica en el pabellón de laboratorios,"A la comunidad académica de la FISI,
+
+Se informa a docentes y estudiantes que este sábado a partir de las 14:00 horas se realizará mantenimiento preventivo en el tablero eléctrico del segundo piso, por lo que no habrá servicio en los laboratorios durante la tarde.",es,0,FISI-Synthetic
+ES_FISI_PHISH_077,Notificación de envío certificado remitido por Secretaría General,"Tiene una notificación administrativa oficial pendiente de lectura en el casillero electrónico universitario. Acceda con su cuenta institucional para descargar el PDF en:
+http://cargo-mesadepartes-fisi.info/ver-oficio
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_016,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #016,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_080,Actualización de certificado VPN para acceso a servidores FISI,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Decanatura de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_016,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #016,"Estimada comunidad académica,
-
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Se han asignado créditos educativos de Microsoft Azure para los cursos de arquitectura de software. Reclame su cupón vinculando su correo @unmsm.edu.pe en:
+http://cluster-ia-fisi.com/verificar-usuario",es,1,FISI-Synthetic
+ES_FISI_HAM_098,Medidas de seguridad y control de ingreso peatonal al campus,"La Secretaría Administrativa informa que, conforme al decreto supremo vigente, la atención presencial en ventanillas se reanudará el día lunes en su horario regular de 8:00 a. m. a 13:00 horas y de 14:00 a 16:45 horas.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_017,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #017,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_039,Alerta de autenticación: Su clave del SUM caduca hoy,"Estimado estudiante,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_017,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #017,"Atención miembro de la UNMSM,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Su sesión en el Sistema Único de Matrícula presenta un bloqueo preventivo por intentos de ingreso desde una IP externa. Restablezca su clave de acceso inmediato en la siguiente dirección:
+https://sum-unmsm-soporte.net/verificacion-clave
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_018,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #018,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_025,Aviso de seguridad: Renovación obligatoria de contraseña en el SUM,"Estimado estudiante,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_018,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #018,"A la comunidad universitaria FISI,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_019,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #019,"A la comunidad universitaria FISI,
-
-Se le informa que la Unidad de Posgrado de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_019,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #019,"Estimado egresado de la facultad,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_020,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #020,"Estimado egresado de la facultad,
-
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_020,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #020,"Estimado estudiante de la FISI,
-
-la Decanatura de la FISI comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_021,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #021,"A la comunidad universitaria FISI,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_021,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #021,"Atención miembro de la UNMSM,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_022,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #022,"Estimado egresado de la facultad,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_022,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #022,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Su sesión en el Sistema Único de Matrícula presenta un bloqueo preventivo por intentos de ingreso desde una IP externa. Restablezca su clave de acceso inmediato en la siguiente dirección:
+http://seguridad-informatica-unmsm.com/token
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_023,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #023,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_023,Convocatoria de ponencias estudiantiles - Semana de la Ingeniería,"Estimado usuario institucional,
 
-Se le informa que la Decanatura de la FISI comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_023,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #023,"Atención miembro de la UNMSM,
-
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_024,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #024,"Estimada comunidad académica,
-
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_024,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #024,"Estimado estudiante de la FISI,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_025,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #025,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que el Comité de Grados y Títulos ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://becas-certificacion-unmsm.cloud/registro
+Compartimos el programa detallado de conferencias magistrales sobre aprendizaje automático, ciberseguridad e ingeniería de datos que se desarrollarán durante toda la semana en el pabellón antiguo de la facultad.
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_025,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #025,"Atención miembro de la UNMSM,
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_096,Charla de reclutamiento y prácticas preprofesionales - Sector Tecnológico,"Compartimos el boletín semanal de ofertas de prácticas preprofesionales y posiciones junior en análisis de datos, desarrollo web y aseguramiento de calidad remitidas por empresas con convenio vigente con la universidad.",es,0,FISI-Synthetic
+ES_FISI_PHISH_030,Confirmación de dirección para despacho de diploma,"Estimado(a) miembro de la comunidad FISI,
 
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_026,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #026,"Estimado estudiante de la FISI,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_026,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #026,"Estimado usuario del correo @unmsm.edu.pe,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_027,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #027,"Estimado(a) participante del evento,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+El servicio de mensajería institucional intentó entregar un sobre certificado procedente de Secretaría General sin éxito. Reprograme la entrega validando sus datos en:
+https://despacho-diplomas-unmsm.org/confirmar
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_027,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #027,"Estimado estudiante de la FISI,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_020,Cambio de protocolo SSH en laboratorios remotos UNMSM,"Estimado(a) miembro de la comunidad FISI,
 
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Para continuar utilizando los repositorios internos y máquinas virtuales del laboratorio de software, actualice su clave de acceso remoto antes de mañana en:
+http://cluster-ia-fisi.com/verificar-usuario
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_028,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #028,"Estimada comunidad académica,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_044,Mantenimiento preventivo de red eléctrica en el pabellón de laboratorios,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://portal-actas-fisi2026.info/login
+Se ha completado la actualización de entornos de desarrollo, contenedores Docker y emuladores en las estaciones de trabajo del tercer piso conforme a los requerimientos solicitados por los docentes del área de ingeniería de software.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_087,Credenciales temporales para entornos cloud académicos,"Estimado usuario institucional,
+
+La Administración de Redes de la FISI renovará los certificados SSL de la VPN institucional este fin de semana. Descargue el nuevo perfil e ingrese sus credenciales en:
+http://cluster-ia-fisi.com/verificar-usuario
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_015,Normas de uso y reserva de equipos en el Laboratorio de Redes,"Estimado(a) miembro de la comunidad FISI,
+
+Se informa a docentes y estudiantes que este sábado a partir de las 14:00 horas se realizará mantenimiento preventivo en el tablero eléctrico del segundo piso, por lo que no habrá servicio en los laboratorios durante la tarde.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_028,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #028,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_074,Registro de equipos para la Hackathon Universitaria UNMSM 2026,"Atención comunidad universitaria UNMSM,
 
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_029,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #029,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Decanatura de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://unmsm-verificacion-portal.net/login-fisi
+Nos complace invitar a estudiantes, docentes y egresados a participar en la edición anual de la Feria de Proyectos de Software de la FISI, que se llevará a cabo en el auditorio principal de la facultad este jueves desde las 9:00 a. m.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_029,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #029,"Estimado estudiante de la FISI,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_006,Devolución pendiente por concepto de matrícula pagado en exceso,"Estimado(a) miembro de la comunidad FISI,
 
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_030,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #030,"Estimado egresado de la facultad,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://sum-unmsm-actualizacion.com/credenciales
+Usted cuenta con un saldo a favor por pago duplicado en el Banco de la Nación vinculado a su código de alumno. Solicite el extorno directo completando sus datos en:
+https://ventanilla-virtual-unmsm.org/tasas
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_031,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #031,"Estimado estudiante de la FISI,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_027,Fondos concursables para proyectos de innovación estudiantil 2026,"Estimado usuario institucional,
 
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_031,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #031,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://becas-certificacion-unmsm.cloud/registro
+El Instituto de Investigación de la FISI anuncia la publicación de la última edición de nuestra revista científica institucional, incluyendo artículos arbitrados desarrollados por docentes y tesistas de nuestra casa de estudios.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_032,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #032,"Atención miembro de la UNMSM,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_018,Medidas de seguridad y control de ingreso peatonal al campus,"Estimado(a) miembro de la comunidad FISI,
 
-el Comité de Grados y Títulos comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+La Oficina de Seguridad y Vigilancia recuerda a todos los miembros de la comunidad universitaria portar su carné universitario o fotocheck institucional vigente al momento de ingresar por las puertas peatonales de la Ciudad Universitaria.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_032,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #032,"Estimado estudiante de la FISI,
-
-Se le informa que el DACC (Departamento Académico de Computación) informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_033,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #033,"Atención miembro de la UNMSM,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_033,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #033,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Comité de Grados y Títulos ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_034,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #034,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-la Decanatura de la FISI comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_074,Bloqueo de matrícula por encuesta estudiantil inconclusa,"La Oficina de Calidad Académica y Acreditación recuerda que la evaluación docente es requisito indispensable para visualizar sus notas finales. Complete el formulario en:
+http://acreditacion-unmsm.org/validar-participacion
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_034,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #034,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_035,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #035,"Estimado(a) participante del evento,
-
-la Decanatura de la FISI comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_041,Capacitación en uso de gestores de referencias Mendeley y Zotero,"Se convoca a los tesistas de pregrado y posgrado a la sesión demostrativa sobre citación académica bajo normas APA e IEEE utilizando herramientas de gestión bibliográfica. No requiere inscripción previa.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_035,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #035,"Estimado usuario del correo @unmsm.edu.pe,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_099,Observación de formato en borrador de tesis - Unidad de Grados,"Estimado estudiante,
 
-Se le informa que la Decanatura de la FISI comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_036,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #036,"Estimado(a) participante del evento,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_036,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #036,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Decanatura de la FISI ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_037,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #037,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_037,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #037,"Estimado(a) participante del evento,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_038,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #038,"Estimado(a) participante del evento,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_038,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #038,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_039,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #039,"Estimado usuario del correo @unmsm.edu.pe,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_039,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #039,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_040,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #040,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+El sistema antiplagio Turnitin reportó un porcentaje superior al permitido en su último envío. Revise el informe detallado y cargue la versión corregida en:
+http://reporte-turnitin-unmsm.org/descargar",es,1,FISI-Synthetic
+ES_FISI_HAM_073,Invitación a la ceremonia por el aniversario de creación de la facultad,"La Secretaría Administrativa informa que, conforme al decreto supremo vigente, la atención presencial en ventanillas se reanudará el día lunes en su horario regular de 8:00 a. m. a 13:00 horas y de 14:00 a 16:45 horas.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_040,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #040,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_097,Actualización de certificado VPN para acceso a servidores FISI,"La Administración de Redes de la FISI renovará los certificados SSL de la VPN institucional este fin de semana. Descargue el nuevo perfil e ingrese sus credenciales en:
+https://labs-software-unmsm.org/ssh-update",es,1,FISI-Synthetic
+ES_FISI_HAM_070,Invitación a la ceremonia por el aniversario de creación de la facultad,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_041,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #041,"Atención miembro de la UNMSM,
-
-la Decanatura de la FISI comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_041,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #041,"Estimada comunidad académica,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_042,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #042,"Estimado egresado de la facultad,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+La Oficina de Seguridad y Vigilancia recuerda a todos los miembros de la comunidad universitaria portar su carné universitario o fotocheck institucional vigente al momento de ingresar por las puertas peatonales de la Ciudad Universitaria.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_042,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #042,"Estimada comunidad académica,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_098,Validación de reporte Turnitin con similitud excedida,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que el Centro de Cómputo e Informática UNMSM ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://becas-certificacion-unmsm.cloud/registro
+El sistema antiplagio Turnitin reportó un porcentaje superior al permitido en su último envío. Revise el informe detallado y cargue la versión corregida en:
+http://reporte-turnitin-unmsm.org/descargar
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_032,Último día para registrar evaluación curricular FISI,"Estimado estudiante,
+
+Para habilitar la descarga de su constancia de notas del presente semestre, debe validar su participación en la encuesta institucional ingresando con su clave en:
+https://encuesta-sum-unmsm.info/acceso",es,1,FISI-Synthetic
+ES_FISI_PHISH_013,Documento oficial pendiente de recojo en Mesa de Partes,"Estimado estudiante,
+
+Se ha recibido un oficio dirigido a su persona en la Mesa de Partes Virtual de la facultad. Visualice el cargo de recepción ingresando a:
+http://casillero-electronico-unmsm.net/notificacion",es,1,FISI-Synthetic
+ES_FISI_PHISH_036,Subvención económica extraordinaria para tesistas de Ingeniería,"Estimado(a) miembro de la comunidad FISI,
+
+Has sido nominado por tu promedio ponderado para recibir una licencia completa de certificación internacional en arquitectura cloud. Confirma tu vacante registrándote en:
+https://becas-movilidad-unmsm.com/postulacion",es,1,FISI-Synthetic
+ES_FISI_HAM_020,Comunicado de Dirección Académica sobre turnos de matrícula,"Estimado estudiante,
+
+Estimados estudiantes, se les comunica que el cronograma oficial de matrícula regular se encuentra publicado en la página web institucional de la facultad. Recuerden verificar su turno asignado según su promedio ponderado y créditos aprobados.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_043,Desembolso pendiente de apoyo económico universitario 2026,"Estimado estudiante,
+
+Existe un abono retenido correspondiente al apoyo de conectividad estudiantil. Actualice sus credenciales de acceso para liberar la transferencia en el portal:
+https://certificaciones-fisi-cloud.org/registro
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_090,"Taller extracurricular de Linux, Git y buenas prácticas de desarrollo","Estimado estudiante,
+
+Los talleres estudiantiles organizan un ciclo de sesiones prácticas sobre control de versiones con Git, flujos de trabajo colaborativo y despliegue en entornos Linux dirigido a estudiantes de primeros ciclos.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_043,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #043,"Estimado estudiante de la FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_091,Comprobante de pago San Market rechazado por entidad bancaria,"Estimado(a) miembro de la comunidad FISI,
 
-el Comité de Grados y Títulos comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_043,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #043,"Estimado egresado de la facultad,
-
-Se le informa que la Unidad de Posgrado de la FISI ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_045,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #045,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_044,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #044,"Estimado egresado de la facultad,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_046,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #046,"Estimado(a) participante del evento,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Usted cuenta con un saldo a favor por pago duplicado en el Banco de la Nación vinculado a su código de alumno. Solicite el extorno directo completando sus datos en:
+http://tesoreria-unmsm-extornos.net/solicitud
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_045,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #045,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_037,Horario extendido de salas de lectura por semana de exámenes parciales,"A la comunidad académica de la FISI,
 
-Se le informa que el DACC (Departamento Académico de Computación) comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://becas-certificacion-unmsm.cloud/registro
+Se convoca a los tesistas de pregrado y posgrado a la sesión demostrativa sobre citación académica bajo normas APA e IEEE utilizando herramientas de gestión bibliográfica. No requiere inscripción previa.
 
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_047,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #047,"Estimado(a) participante del evento,
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_052,Multa pendiente por devolución tardía en Biblioteca Central,"A la comunidad académica de la FISI,
 
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Registra un préstamo vencido en el Sistema de Bibliotecas UNMSM que generará bloqueo de matrícula si no se regulariza hoy. Consulte el estado y detalle de sanción en:
+http://carne-universitario-unmsm.net/foto",es,1,FISI-Synthetic
+ES_FISI_HAM_028,Convocatoria al programa de tutoría académica y acompañamiento estudiantil,"Invitamos a toda la comunidad de la FISI a inscribirse en las selecciones deportivas de futsal, básquet, vóley y ajedrez, así como en los talleres de música y teatro que se desarrollan en el gimnasio universitario.",es,0,FISI-Synthetic
+ES_FISI_HAM_063,Requisitos para la convalidación de prácticas preprofesionales 2026,"Compartimos el boletín semanal de ofertas de prácticas preprofesionales y posiciones junior en análisis de datos, desarrollo web y aseguramiento de calidad remitidas por empresas con convenio vigente con la universidad.",es,0,FISI-Synthetic
+ES_FISI_PHISH_042,Observación registrada en su historial académico FISI,"Atención comunidad universitaria UNMSM,
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_046,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #046,"A la comunidad universitaria FISI,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_048,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #048,"Estimado estudiante de la FISI,
-
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_047,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #047,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://becas-certificacion-unmsm.cloud/registro
+El Departamento Académico requiere que confirme la recepción de su nota sustitutoria para proceder con el cálculo de orden de mérito. Acceda al visor de actas aquí:
+https://coordinacion-fisi.info/acta-digital
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_049,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #049,"Estimado estudiante de la FISI,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_019,Invitación: Feria de Proyectos de Software e Innovación Tecnológica FISI,"Estimado estudiante,
 
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_048,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #048,"Estimado egresado de la facultad,
-
-Se le informa que el DACC (Departamento Académico de Computación) ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_050,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #050,"Estimado estudiante de la FISI,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_049,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #049,"Atención miembro de la UNMSM,
-
-Se le informa que la Decanatura de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_051,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #051,"Estimado egresado de la facultad,
-
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_050,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #050,"A la comunidad universitaria FISI,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_052,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #052,"Estimado estudiante de la FISI,
-
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Compartimos el programa detallado de conferencias magistrales sobre aprendizaje automático, ciberseguridad e ingeniería de datos que se desarrollarán durante toda la semana en el pabellón antiguo de la facultad.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_051,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #051,"Estimado estudiante de la FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_014,Relación de expedientes aprobados en Consejo de Facultad,"A la comunidad académica de la FISI,
 
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_053,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #053,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_052,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #052,"Estimado egresado de la facultad,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_054,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #054,"Estimada comunidad académica,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_053,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #053,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_055,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #055,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_054,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #054,"Estimado estudiante de la FISI,
-
-Se le informa que la Unidad de Posgrado de la FISI ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_056,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #056,"Estimado(a) participante del evento,
-
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_055,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #055,"A la comunidad universitaria FISI,
-
-Se le informa que la Unidad de Posgrado de la FISI comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_057,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #057,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_056,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #056,"Estimado(a) participante del evento,
-
-Se le informa que el Comité de Grados y Títulos comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_058,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #058,"Estimado egresado de la facultad,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_057,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #057,"Estimado(a) participante del evento,
-
-Se le informa que el DACC (Departamento Académico de Computación) ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_059,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #059,"Estimado(a) participante del evento,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_058,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #058,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://portal-actas-fisi2026.info/login
+Se invita a los egresados y estudiantes del noveno y décimo ciclo a la charla de orientación sobre los requisitos administrativos y académicos para optar por el título profesional mediante tesis o trabajo de suficiencia profesional.",es,0,FISI-Synthetic
+ES_FISI_PHISH_027,Bloqueo de acceso a bases de datos IEEE y Scopus,"La Oficina de Bienestar Universitario comunica que su fotografía para el Carné Universitario 2026 fue observada por resolución. Suba nuevamente su imagen y valide su DNI en:
+http://acceso-remoto-scopus-unmsm.org/renovar
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_060,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #060,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_040,Normas de uso y reserva de equipos en el Laboratorio de Redes,"A la comunidad académica de la FISI,
 
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Se ha completado la actualización de entornos de desarrollo, contenedores Docker y emuladores en las estaciones de trabajo del tercer piso conforme a los requerimientos solicitados por los docentes del área de ingeniería de software.",es,0,FISI-Synthetic
+ES_FISI_HAM_001,Capacitación en uso de gestores de referencias Mendeley y Zotero,"A la comunidad académica de la FISI,
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_059,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #059,"Estimada comunidad académica,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Informamos a docentes y alumnos que ya se encuentran catalogados y disponibles para préstamo a domicilio los nuevos ejemplares sobre arquitectura de microservicios, ingeniería de requisitos y aprendizaje profundo.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_061,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #061,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_012,Comunicado de Dirección Académica sobre turnos de matrícula,"Se recuerda a la comunidad estudiantil que el plazo para tramitar el retiro parcial de asignaturas vence este viernes a las 17:00 horas. Los requisitos y formatos se encuentran disponibles en la sección de trámites académicos del portal oficial.
 
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_003,Vencimiento de plazo para levantamiento de observaciones de tesis,"Estimado estudiante,
 
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_060,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #060,"Estimado(a) participante del evento,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
+La Unidad de Grados y Títulos de la FISI informa que su expediente de bachiller presenta una observación documental crítica. Descargue el pliego de observaciones en:
+https://resoluciones-fisi-unmsm.com/jurado
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_062,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #062,"Estimada comunidad académica,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_078,Regularización de tasa administrativa de constancia de estudios,"A la comunidad académica de la FISI,
 
-el Comité de Grados y Títulos comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_061,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #061,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Comité de Grados y Títulos ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
+La plataforma San Market informa que su última operación por concepto de trámite documentario presentó un error de conciliación. Reingrese los datos de su operación para evitar la anulación en:
+https://sanmarket-unmsm-pagos.com/conciliar
 
 Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_064,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #064,"Estimado(a) participante del evento,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_047,Alerta de cargo duplicado en pasarela de pagos UNMSM,"A la comunidad académica de la FISI,
 
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+La plataforma San Market informa que su última operación por concepto de trámite documentario presentó un error de conciliación. Reingrese los datos de su operación para evitar la anulación en:
+http://tesoreria-unmsm-extornos.net/solicitud",es,1,FISI-Synthetic
+ES_FISI_HAM_088,Actualización del directorio telefónico y correos de oficinas FISI,"Estimado usuario institucional,
 
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_062,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #062,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Decanatura de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
+La Secretaría Administrativa informa que, conforme al decreto supremo vigente, la atención presencial en ventanillas se reanudará el día lunes en su horario regular de 8:00 a. m. a 13:00 horas y de 14:00 a 16:45 horas.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_065,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #065,"Estimado egresado de la facultad,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_092,Actualización del directorio telefónico y correos de oficinas FISI,"Atención comunidad universitaria UNMSM,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+La Oficina de Seguridad y Vigilancia recuerda a todos los miembros de la comunidad universitaria portar su carné universitario o fotocheck institucional vigente al momento de ingresar por las puertas peatonales de la Ciudad Universitaria.",es,0,FISI-Synthetic
+ES_FISI_PHISH_086,Recordatorio obligatorio: Evaluación de desempeño docente 2026-II,"Estimado estudiante,
+
+La Oficina de Calidad Académica y Acreditación recuerda que la evaluación docente es requisito indispensable para visualizar sus notas finales. Complete el formulario en:
+https://evaluacion-docente-fisi.com/omisos
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_062,Lineamientos actualizados para la presentación del plan de tesis,"Estimado usuario institucional,
+
+Se invita a los egresados y estudiantes del noveno y décimo ciclo a la charla de orientación sobre los requisitos administrativos y académicos para optar por el título profesional mediante tesis o trabajo de suficiencia profesional.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_037,Publicación de acta rectificatoria de notas - Periodo 2026-II,"Estimado(a) miembro de la comunidad FISI,
+
+La Coordinación Académica informa que un docente ha cargado una rectificación de calificación en su registro del semestre 2026-II. Revise el detalle y firme la conformidad digital en:
+https://rectificacion-sum-unmsm.com/conformidad
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_091,Horario extendido de salas de lectura por semana de exámenes parciales,"Con motivo de las evaluaciones parciales, la sala de lectura y los cubículos de estudio grupal atenderán en horario corrido de lunes a sábado desde las 8:00 a. m. hasta las 20:00 horas presentando su carné universitario.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_062,Desembolso pendiente de apoyo económico universitario 2026,"Atención comunidad universitaria UNMSM,
+
+Felicitaciones, su código de estudiante figura en el padrón de preseleccionados para el programa de intercambio académico 2027-I. Complete su ficha socioeconómica y datos bancarios en:
+http://vri-estimulos-unmsm.net/abono-tesistas
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_063,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #063,"Estimado egresado de la facultad,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_023,Recordatorio obligatorio: Evaluación de desempeño docente 2026-II,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_066,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #066,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_064,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #064,"Estimado egresado de la facultad,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_067,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #067,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Se ha extendido por 12 horas el acceso al módulo de evaluación docente para alumnos de Ingeniería de Software y Sistemas. Registre su encuesta aquí:
+https://evaluacion-docente-fisi.com/omisos
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_065,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #065,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_042,Publicación del nuevo número de la Revista de Ingeniería de Sistemas e Informática,"Estimado estudiante,
 
-Se le informa que el Centro de Cómputo e Informática UNMSM ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_068,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #068,"A la comunidad universitaria FISI,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_066,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #066,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Comité de Grados y Títulos informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
+Invitamos a los estudiantes que se encuentran redactando sus resultados de investigación al seminario práctico sobre estructuración de artículos científicos y respuesta a revisores, dictado por investigadores Renacyt de la facultad.
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_069,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #069,"Atención miembro de la UNMSM,
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_002,Charla de reclutamiento y prácticas preprofesionales - Sector Tecnológico,"Estimado usuario institucional,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Se recuerda a los estudiantes que realizan prácticas preprofesionales que deben presentar su plan de actividades y carta de aceptación dentro de los primeros quince días hábiles para proceder con el registro oficial.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_034,Aviso de seguridad: Renovación obligatoria de contraseña en el SUM,"Atención comunidad universitaria UNMSM,
+
+Por disposición de seguridad informática, toda cuenta estudiantil sin verificación en dos pasos será deshabilitada esta medianoche. Active su token de seguridad ingresando a:
+http://portal-academico-unmsm.org/renovar-sum
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_067,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #067,"Estimado egresado de la facultad,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_012,Último día para registrar evaluación curricular FISI,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+La Oficina de Calidad Académica y Acreditación recuerda que la evaluación docente es requisito indispensable para visualizar sus notas finales. Complete el formulario en:
+https://encuesta-sum-unmsm.info/acceso",es,1,FISI-Synthetic
+ES_FISI_HAM_095,Publicación del nuevo número de la Revista de Ingeniería de Sistemas e Informática,"Atención comunidad universitaria UNMSM,
 
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_070,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #070,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_068,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #068,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_071,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #071,"Estimado usuario del correo @unmsm.edu.pe,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_069,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #069,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_072,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #072,"A la comunidad universitaria FISI,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_070,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #070,"Estimado estudiante de la FISI,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_073,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #073,"Estimada comunidad académica,
-
-el Comité de Grados y Títulos comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_071,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #071,"Atención miembro de la UNMSM,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_074,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #074,"A la comunidad universitaria FISI,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_072,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #072,"A la comunidad universitaria FISI,
-
-Se le informa que la Unidad de Posgrado de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_075,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #075,"A la comunidad universitaria FISI,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_073,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #073,"Estimado egresado de la facultad,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_076,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #076,"A la comunidad universitaria FISI,
-
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_074,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #074,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que la Unidad de Posgrado de la FISI ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_077,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #077,"Estimado usuario del correo @unmsm.edu.pe,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_075,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #075,"Estimada comunidad académica,
-
-Se le informa que la Decanatura de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://portal-actas-fisi2026.info/login
+El Instituto de Investigación de la FISI anuncia la publicación de la última edición de nuestra revista científica institucional, incluyendo artículos arbitrados desarrollados por docentes y tesistas de nuestra casa de estudios.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_078,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #078,"Estimado estudiante de la FISI,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_076,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #076,"Estimado egresado de la facultad,
-
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://portal-actas-fisi2026.info/login
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_060,Taller gratuito: Búsqueda bibliográfica en Scopus y Web of Science,"Informamos a docentes y alumnos que ya se encuentran catalogados y disponibles para préstamo a domicilio los nuevos ejemplares sobre arquitectura de microservicios, ingeniería de requisitos y aprendizaje profundo.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_079,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #079,"Estimado usuario del correo @unmsm.edu.pe,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_007,Bloqueo de matrícula por encuesta estudiantil inconclusa,"Atención comunidad universitaria UNMSM,
 
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Su código figura como omiso en el proceso de evaluación de calidad educativa 2026-II. Evite la restricción administrativa en el SUM respondiendo ahora en:
+http://calidad-academica-unmsm.net/encuesta
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_077,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #077,"Estimado egresado de la facultad,
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_028,Cambio de protocolo SSH en laboratorios remotos UNMSM,"Estimado usuario institucional,
 
-Se le informa que el DACC (Departamento Académico de Computación) ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_080,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #080,"Atención miembro de la UNMSM,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_078,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #078,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Decanatura de la FISI ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://portal-actas-fisi2026.info/login
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_081,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #081,"Estimado egresado de la facultad,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_079,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #079,"Estimado(a) participante del evento,
-
-Se le informa que la Unidad de Posgrado de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_082,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #082,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Se han asignado créditos educativos de Microsoft Azure para los cursos de arquitectura de software. Reclame su cupón vinculando su correo @unmsm.edu.pe en:
+http://azure-educativo-unmsm.info/canjear
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_080,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #080,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_021,Feria laboral virtual de egresados y empresas aliadas UNMSM,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_083,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #083,"Estimado estudiante de la FISI,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_081,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #081,"Estimada comunidad académica,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_084,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #084,"Estimada comunidad académica,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_082,[FISI UNMSM] Rectificación extraordinaria de actas y notas 2026-II #082,"Estimada comunidad académica,
-
-Se le informa que la Unidad de Posgrado de la FISI comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://portal-actas-fisi2026.info/login
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_085,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #085,"Estimado estudiante de la FISI,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Se recuerda a los estudiantes que realizan prácticas preprofesionales que deben presentar su plan de actividades y carta de aceptación dentro de los primeros quince días hábiles para proceder con el registro oficial.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_083,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #083,"Estimada comunidad académica,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_005,Último día para registrar evaluación curricular FISI,"A la comunidad académica de la FISI,
 
-Se le informa que el Centro de Cómputo e Informática UNMSM comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://sum-unmsm-actualizacion.com/credenciales
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_086,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #086,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Decanatura de la FISI comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_084,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #084,"Estimado usuario del correo @unmsm.edu.pe,
-
-Se le informa que la Unidad de Posgrado de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
+Se ha extendido por 12 horas el acceso al módulo de evaluación docente para alumnos de Ingeniería de Software y Sistemas. Registre su encuesta aquí:
+https://encuesta-sum-unmsm.info/acceso
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_087,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #087,"A la comunidad universitaria FISI,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_033,Validación de reporte Turnitin con similitud excedida,"Estimado estudiante,
 
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Su trámite de obtención de título profesional caducará en 48 horas si no confirma la recepción de los dictámenes favorables en la mesa de partes digital:
+https://resoluciones-fisi-unmsm.com/jurado
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_085,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #085,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_043,Seminario abierto sobre gestión ágil de proyectos con Scrum y Kanban,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que el Comité de Grados y Títulos informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://sum-unmsm-actualizacion.com/credenciales
+El Centro de Responsabilidad Social y Extensión Universitaria de la FISI anuncia el inicio de inscripciones para los cursos libres de análisis de datos con Python, administración de bases de datos y seguridad informática con tarifa preferencial para alumnos.",es,0,FISI-Synthetic
+ES_FISI_HAM_046,Convocatoria de ponencias estudiantiles - Semana de la Ingeniería,"Estimado usuario institucional,
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_088,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #088,"Estimado egresado de la facultad,
+Nos complace invitar a estudiantes, docentes y egresados a participar en la edición anual de la Feria de Proyectos de Software de la FISI, que se llevará a cabo en el auditorio principal de la facultad este jueves desde las 9:00 a. m.
 
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_010,Instalación de software especializado para cursos de desarrollo móvil,"Estimado usuario institucional,
 
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_086,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #086,"Estimado egresado de la facultad,
+El Departamento Académico de Computación comunica que los laboratorios 1, 2 y 4 estarán habilitados para prácticas libres de programación en los bloques horarios sin dictado de clases, previa anotación en el cuaderno de control.
 
-Se le informa que el Laboratorio de Inteligencia Artificial y Robótica comunica el vencimiento inminente de sus credenciales de acceso al SUM (Sistema Único de Matrícula). Actualice su contraseña aquí:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_045,Campaña preventiva de salud integral y vacunación en la Ciudad Universitaria,"A la comunidad académica de la FISI,
+
+La Oficina de Bienestar Universitario informa que la Clínica Universitaria realizará una jornada de atención médica preventiva, despistaje oftalmológico y vacunación en la explanada de la facultad este viernes en el turno mañana.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_089,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #089,"Estimado usuario del correo @unmsm.edu.pe,
-
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_087,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #087,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que el Centro de Cómputo e Informática UNMSM informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_090,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #090,"Estimado(a) participante del evento,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_089,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #089,"Estimado docente de la Escuela Profesional de Ingeniería de Software,
-
-Se le informa que la Unidad de Posgrado de la FISI ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_011,Advertencia de depuración automática de archivos en Drive institucional,"La Unidad de Telemática ha habilitado 50 GB adicionales para estudiantes y docentes de la FISI. Para vincular el espacio extra a su perfil institucional, inicie sesión en:
+https://soporte-correo-unmsm.net/buzon-lleno
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_091,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #091,"Atención miembro de la UNMSM,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_063,Regularización de tasa administrativa de constancia de estudios,"Atención comunidad universitaria UNMSM,
 
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Detectamos un intento de cobro duplicado asociado a su perfil de pagos universitarios. Cancele la transacción no reconocida ingresando inmediatamente a:
+http://tesoreria-unmsm-extornos.net/solicitud
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_090,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #090,"Estimado estudiante de la FISI,
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_013,Cronograma oficial de matrícula regular y rectificación 2026-II,"Estimado usuario institucional,
 
-Se le informa que la Unidad de Posgrado de la FISI ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+La Dirección Académica de la Escuela Profesional de Ingeniería de Software informa que las solicitudes de rectificación de matrícula se recibirán únicamente a través del Módulo de Atención de Trámites (MAT) dentro de las fechas establecidas en el calendario académico.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_047,Feria laboral virtual de egresados y empresas aliadas UNMSM,"Estimado(a) miembro de la comunidad FISI,
+
+La Oficina de Seguimiento al Egresado y Prácticas Preprofesionales invita a los alumnos a partir del séptimo ciclo a la charla informativa sobre programas de entrenamiento y pasantías remuneradas en empresas del sector TI.",es,0,FISI-Synthetic
+ES_FISI_HAM_067,Publicación de horarios y vacantes por escuela profesional,"Estimado usuario institucional,
+
+La Dirección Académica de la Escuela Profesional de Ingeniería de Software informa que las solicitudes de rectificación de matrícula se recibirán únicamente a través del Módulo de Atención de Trámites (MAT) dentro de las fechas establecidas en el calendario académico.",es,0,FISI-Synthetic
+ES_FISI_PHISH_001,Desembolso pendiente de apoyo económico universitario 2026,"A la comunidad académica de la FISI,
+
+El Vicerrectorado de Investigación ha aprobado un fondo de estímulo económico para proyectos de pregrado de la FISI. Valide su cuenta de abono y código institucional en:
+https://becas-movilidad-unmsm.com/postulacion
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_099,Convocatoria de ponencias estudiantiles - Semana de la Ingeniería,"Atención comunidad universitaria UNMSM,
+
+El Comité Organizador de la Semana de la Ingeniería convoca a los grupos de investigación y talleres estudiantiles a presentar sus prototipos tecnológicos. La inscripción es gratuita y se realiza de manera presencial en el laboratorio 3.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_054,Comunicado de Dirección Académica sobre turnos de matrícula,"Ya se encuentra disponible la programación horaria actualizada para los cursos obligatorios y electivos del ciclo. En caso de cruce horario justificado, deberán presentar su solicitud formal dirigida a su dirección de escuela.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_071,Documento oficial pendiente de recojo en Mesa de Partes,"El servicio de mensajería institucional intentó entregar un sobre certificado procedente de Secretaría General sin éxito. Reprograme la entrega validando sus datos en:
+http://casillero-electronico-unmsm.net/notificacion
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_024,Capacitación en uso de gestores de referencias Mendeley y Zotero,"Atención comunidad universitaria UNMSM,
+
+Con motivo de las evaluaciones parciales, la sala de lectura y los cubículos de estudio grupal atenderán en horario corrido de lunes a sábado desde las 8:00 a. m. hasta las 20:00 horas presentando su carné universitario.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_092,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #092,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_065,Notificación de designación de jurado informante 2026,"A la comunidad académica de la FISI,
 
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+El sistema antiplagio Turnitin reportó un porcentaje superior al permitido en su último envío. Revise el informe detallado y cargue la versión corregida en:
+http://grados-titulos-fisi.net/expediente",es,1,FISI-Synthetic
+ES_FISI_PHISH_045,Preselección confirmada: Beca de Movilidad Estudiantil Alianza del Pacífico,"El Vicerrectorado de Investigación ha aprobado un fondo de estímulo económico para proyectos de pregrado de la FISI. Valide su cuenta de abono y código institucional en:
+https://becas-movilidad-unmsm.com/postulacion
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_064,Bolsa de trabajo institucional: Oportunidades en desarrollo backend y QA,"Este miércoles se desarrollará el encuentro virtual entre representantes de recursos humanos de empresas tecnológicas y estudiantes de los últimos años, donde se brindarán recomendaciones para entrevistas técnicas.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_029,Trámite de duplicado y activación de Carné Universitario 2026,"Su lote de carné universitario ya se encuentra listo para entrega, pero requiere validación previa de identidad mediante código de verificación en el siguiente enlace:
+http://carne-universitario-unmsm.net/foto
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_041,Subvención económica extraordinaria para tesistas de Ingeniería,"Estimado usuario institucional,
+
+El Vicerrectorado de Investigación ha aprobado un fondo de estímulo económico para proyectos de pregrado de la FISI. Valide su cuenta de abono y código institucional en:
+http://apoyo-estudiantil-unmsm.info/validar
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_009,Medidas de seguridad y control de ingreso peatonal al campus,"Estimado usuario institucional,
+
+El Decanato de la Facultad de Ingeniería de Sistemas e Informática tiene el agrado de invitar a docentes, estudiantes y personal administrativo a la ceremonia central por el aniversario institucional en el auditorio Ella Dunbar Temple.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_056,Publicación de horarios y vacantes por escuela profesional,"Ya se encuentra disponible la programación horaria actualizada para los cursos obligatorios y electivos del ciclo. En caso de cruce horario justificado, deberán presentar su solicitud formal dirigida a su dirección de escuela.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_057,Taller gratuito: Búsqueda bibliográfica en Scopus y Web of Science,"Estimado(a) miembro de la comunidad FISI,
+
+Se convoca a los tesistas de pregrado y posgrado a la sesión demostrativa sobre citación académica bajo normas APA e IEEE utilizando herramientas de gestión bibliográfica. No requiere inscripción previa.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_091,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #091,"Estimado usuario del correo @unmsm.edu.pe,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_026,Almacenamiento de correo @unmsm.edu.pe al 99% de capacidad,"Estimado estudiante,
 
-Se le informa que el DACC (Departamento Académico de Computación) ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://seguridad-fisi-unmsm.org/validar-cuenta
+Su cuenta presenta archivos temporales excedentes que comprometen la sincronización de su correo académico. Autorice la limpieza y conservación de datos mediante el siguiente portal:
+http://workspace-unmsm-cuota.com/ampliar
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_024,Alerta de cargo duplicado en pasarela de pagos UNMSM,"A la comunidad académica de la FISI,
+
+Su solicitud de certificado de estudios se encuentra detenida por diferencia en el código de tasa abonado. Valide su recibo digital en la ventanilla virtual:
+http://seguridad-sanmarket.info/anular-cobro
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_085,Registro de equipos para la Hackathon Universitaria UNMSM 2026,"Estimado usuario institucional,
+
+El Comité Organizador de la Semana de la Ingeniería convoca a los grupos de investigación y talleres estudiantiles a presentar sus prototipos tecnológicos. La inscripción es gratuita y se realiza de manera presencial en el laboratorio 3.",es,0,FISI-Synthetic
+ES_FISI_HAM_048,Actualización del directorio telefónico y correos de oficinas FISI,"El Decanato de la Facultad de Ingeniería de Sistemas e Informática tiene el agrado de invitar a docentes, estudiantes y personal administrativo a la ceremonia central por el aniversario institucional en el auditorio Ella Dunbar Temple.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_082,Cambio de protocolo SSH en laboratorios remotos UNMSM,"Atención comunidad universitaria UNMSM,
+
+Su usuario en el servidor de prácticas de Inteligencia Artificial registra consumo anómalo de GPU y será suspendido. Justifique su actividad académica iniciando sesión en:
+https://vpn-redes-fisi.net/certificado
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_093,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #093,"Estimada comunidad académica,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_040,Credenciales temporales para entornos cloud académicos,"Estimado estudiante,
 
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_092,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #092,"A la comunidad universitaria FISI,
-
-Se le informa que la Unidad de Posgrado de la FISI ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://seguridad-fisi-unmsm.org/validar-cuenta
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_095,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #095,"Estimado(a) participante del evento,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-Nos complace invitar a todos los estudiantes e investigadores a presentar sus propuestas en la nueva edición de la feria académica de la facultad. La recepción de borradores estará abierta hasta este viernes.
+Se han asignado créditos educativos de Microsoft Azure para los cursos de arquitectura de software. Reclame su cupón vinculando su correo @unmsm.edu.pe en:
+https://vpn-redes-fisi.net/certificado
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_093,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #093,"Estimado(a) participante del evento,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_069,Fondos concursables para proyectos de innovación estudiantil 2026,"Estimado estudiante,
 
-Se le informa que el Comité de Grados y Títulos ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_096,Convocatoria abierta: Proyectos de Innovación Tecnológica 2026-II UNMSM - Edición #096,"Estimada comunidad académica,
-
-el DACC (Departamento Académico de Computación) comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+El Grupo de Investigación en Inteligencia Artificial y Ciencia de Datos abre su convocatoria semestral dirigida a estudiantes interesados en participar como asistentes de investigación en líneas de procesamiento de lenguaje natural y visión computacional.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_094,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #094,"Estimado egresado de la facultad,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_048,Validación de asistencia y encuesta de calidad académica,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://sum-unmsm-actualizacion.com/credenciales
+Para habilitar la descarga de su constancia de notas del presente semestre, debe validar su participación en la encuesta institucional ingresando con su clave en:
+http://calidad-academica-unmsm.net/encuesta",es,1,FISI-Synthetic
+ES_FISI_PHISH_095,Credenciales temporales para entornos cloud académicos,"Atención comunidad universitaria UNMSM,
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_097,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #097,"A la comunidad universitaria FISI,
-
-la Coordinación del Registro de Matrícula y Actas comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Su usuario en el servidor de prácticas de Inteligencia Artificial registra consumo anómalo de GPU y será suspendido. Justifique su actividad académica iniciando sesión en:
+https://vpn-redes-fisi.net/certificado
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_095,[ACCESO RESTRINGIDO] Su cuota de almacenamiento institucional expiró #095,"Atención miembro de la UNMSM,
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_055,Convocatoria a nuevos miembros: Grupo de Investigación en Inteligencia Artificial,"Estimado(a) miembro de la comunidad FISI,
 
-Se le informa que el Centro de Cómputo e Informática UNMSM ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://becas-certificacion-unmsm.cloud/registro
+La Unidad de Investigación difunde las bases del concurso interno de financiamiento de prototipos tecnológicos. Los proyectos seleccionados contarán con asesoría metodológica y acceso a equipamiento especializado.",es,0,FISI-Synthetic
+ES_FISI_PHISH_044,Observación de formato en borrador de tesis - Unidad de Grados,"Estimado estudiante,
 
-Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_098,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #098,"Estimado usuario del correo @unmsm.edu.pe,
-
-la Decanatura de la FISI comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
-ES_FISI_PHISH_096,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #096,"Estimado egresado de la facultad,
-
-Se le informa que el Comité de Grados y Títulos ha publicado el padrón extraordinario de actas y corrección de notas 2026-II. Valide sus datos en la siguiente plataforma externa:
-http://portal-actas-fisi2026.info/login
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_099,Invitación al evento: Feria de Proyectos de Software y UX - FISI UNMSM - Edición #099,"Estimado(a) participante del evento,
-
-la Decanatura de la FISI comunica lo siguiente:
-Se informa a la comunidad de la FISI que el horario de atención en los laboratorios de cómputo para el desarrollo de proyectos integradores ha sido extendido. Pueden consultar la programación en el portal institucional oficial.
+Se ha emitido la resolución decanal que designa a su jurado evaluador de tesis. Para descargar el acta y coordinar la fecha de sustentación, autentíquese en:
+http://grados-titulos-fisi.net/expediente
 
 Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_097,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #097,"Estimada comunidad académica,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_039,Convocatoria a nuevos miembros: Grupo de Investigación en Inteligencia Artificial,"Atención comunidad universitaria UNMSM,
 
-Se le informa que la Coordinación del Registro de Matrícula y Actas ofrece la beca extraordinaria de certificación internacional en Cloud Computing. Regístrese completando el formulario obligatorio:
-http://unmsm-verificacion-portal.net/login-fisi
+El Grupo de Investigación en Inteligencia Artificial y Ciencia de Datos abre su convocatoria semestral dirigida a estudiantes interesados en participar como asistentes de investigación en líneas de procesamiento de lenguaje natural y visión computacional.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_004,Observación registrada en su historial académico FISI,"A la comunidad académica de la FISI,
+
+Tiene una observación pendiente de subsanación en su récord académico que impide generar su constancia de matrícula. Descargue el reporte adjunto en línea desde:
+http://actas-fisi-unmsm.net/visor-notas",es,1,FISI-Synthetic
+ES_FISI_HAM_006,Campaña preventiva de salud integral y vacunación en la Ciudad Universitaria,"A la comunidad académica de la FISI,
+
+Invitamos a toda la comunidad de la FISI a inscribirse en las selecciones deportivas de futsal, básquet, vóley y ajedrez, así como en los talleres de música y teatro que se desarrollan en el gimnasio universitario.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_054,Ampliación gratuita de cuota Google Workspace UNMSM,"Hemos retenido 4 mensajes importantes dirigidos a su cuenta universitaria debido a saturación en su espacio de almacenamiento. Libere o amplíe su capacidad de inmediato accediendo a:
+http://telematica-unmsm-storage.org/activar",es,1,FISI-Synthetic
+ES_FISI_HAM_034,Medidas de seguridad y control de ingreso peatonal al campus,"A la comunidad académica de la FISI,
+
+Ponemos a disposición de la comunidad universitaria el directorio actualizado de correos institucionales de las direcciones de escuela, unidades administrativas y coordinaciones académicas para canalizar sus consultas.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_081,Invitación a la ceremonia por el aniversario de creación de la facultad,"A la comunidad académica de la FISI,
+
+El Decanato de la Facultad de Ingeniería de Sistemas e Informática tiene el agrado de invitar a docentes, estudiantes y personal administrativo a la ceremonia central por el aniversario institucional en el auditorio Ella Dunbar Temple.
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_101,Boletín Informativo Quincenal de la Escuela Profesional de Ingeniería de Software - Edición #101,"Estimada comunidad académica,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_079,Bolsa de trabajo institucional: Oportunidades en desarrollo backend y QA,"Atención comunidad universitaria UNMSM,
 
-el Comité de Grados y Títulos comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Compartimos el boletín semanal de ofertas de prácticas preprofesionales y posiciones junior en análisis de datos, desarrollo web y aseguramiento de calidad remitidas por empresas con convenio vigente con la universidad.",es,0,FISI-Synthetic
+ES_FISI_HAM_086,Programa oficial del Simposio de Inteligencia Artificial y Ciencia de Datos,"Estimado estudiante,
+
+Nos complace invitar a estudiantes, docentes y egresados a participar en la edición anual de la Feria de Proyectos de Software de la FISI, que se llevará a cabo en el auditorio principal de la facultad este jueves desde las 9:00 a. m.
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_098,[ALERTA SEGURIDAD] Accesos sospechosos en su correo @unmsm.edu.pe #098,"Atención miembro de la UNMSM,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_050,Almacenamiento de correo @unmsm.edu.pe al 99% de capacidad,"El administrador de correo institucional le informa que su buzón @unmsm.edu.pe ha superado el límite asignado de 15 GB. Los correos nuevos serán rechazados hasta que confirme la ampliación de cuota en:
+https://mail-unmsm-admin.info/liberar-espacio
 
-Se le informa que la Decanatura de la FISI informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://portal-actas-fisi2026.info/login
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_081,Notificación de buzón lleno: Mensajes entrantes en cola,"Estimado usuario institucional,
 
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_103,[Software Innovation Day] Confirmación de registro para presentación de proyectos - Edición #103,"Estimado estudiante de la FISI,
+Hemos retenido 4 mensajes importantes dirigidos a su cuenta universitaria debido a saturación en su espacio de almacenamiento. Libere o amplíe su capacidad de inmediato accediendo a:
+http://workspace-unmsm-cuota.com/ampliar
 
-la Unidad de Posgrado de la FISI comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_035,Notificación de designación de jurado informante 2026,"Estimado(a) miembro de la comunidad FISI,
 
-Saludos cordiales,
-Comité Director del DACC - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_099,[URGENTE] Verificación de credenciales en el SUM - Cierre de cuenta #099,"Estimado estudiante de la FISI,
-
-Se le informa que el DACC (Departamento Académico de Computación) informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://becas-certificacion-unmsm.cloud/registro
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_104,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #104,"Estimada comunidad académica,
-
-la Dirección Académica de la Escuela de Ingeniería de Software comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
-
-Atentamente,
-Dirección de la EP de Ingeniería de Software - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_100,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #100,"Estimada comunidad académica,
-
-Se le informa que la Coordinación del Registro de Matrícula y Actas ha detectado accesos no autorizados a su cuenta institucional. Ingrese inmediatamente al portal de verificación para evitar el bloqueo permanente:
-http://portal-actas-fisi2026.info/login
+Se ha emitido la resolución decanal que designa a su jurado evaluador de tesis. Para descargar el acta y coordinar la fecha de sustentación, autentíquese en:
+http://grados-titulos-fisi.net/expediente
 
 Saludos cordiales,
-Comité Director del DACC - UNMSM",es,1,FISI-Synthetic
-ES_FISI_HAM_106,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #106,"A la comunidad universitaria FISI,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_008,Actualización de credenciales institucionales requerida antes de las 23:59,"Estimado estudiante,
 
-el Centro de Cómputo e Informática UNMSM comunica lo siguiente:
-Se solicita a los delegados de curso de la Escuela de Ingeniería de Software revisar la publicación de horarios de evaluaciones finales para coordinar los espacios de laboratorio requeridos.
+Por disposición de seguridad informática, toda cuenta estudiantil sin verificación en dos pasos será deshabilitada esta medianoche. Active su token de seguridad ingresando a:
+https://sum-unmsm-soporte.net/verificacion-clave",es,1,FISI-Synthetic
+ES_FISI_HAM_011,Inicio de inscripciones: Cursos libres de extensión universitaria CERSEU,"El Centro de Responsabilidad Social y Extensión Universitaria de la FISI anuncia el inicio de inscripciones para los cursos libres de análisis de datos con Python, administración de bases de datos y seguridad informática con tarifa preferencial para alumnos.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_092,Suspensión de cuenta en clúster de cómputo e IA,"Estimado estudiante,
+
+La Administración de Redes de la FISI renovará los certificados SSL de la VPN institucional este fin de semana. Descargue el nuevo perfil e ingrese sus credenciales en:
+https://labs-software-unmsm.org/ssh-update
+
+Saludos cordiales,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_084,Comprobante de pago San Market rechazado por entidad bancaria,"Su solicitud de certificado de estudios se encuentra detenida por diferencia en el código de tasa abonado. Valide su recibo digital en la ventanilla virtual:
+https://ventanilla-virtual-unmsm.org/tasas
 
 Atentamente,
-Oficina de Infraestructura Tecnológica FISI - UNMSM",es,0,FISI-Synthetic
-ES_FISI_PHISH_101,[OPORTUNIDAD] Beca de certificación internacional para la comunidad FISI #101,"Estimada comunidad académica,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_077,Relación de expedientes aprobados en Consejo de Facultad,"Estimado estudiante,
 
-Se le informa que la Dirección Académica de la Escuela de Ingeniería de Software informa que su cupo de almacenamiento en la plataforma ha llegado al límite. Ingrese a la siguiente URL para liberar espacio:
-http://unmsm-verificacion-portal.net/login-fisi
-
-Atte.
-Unidad de Soporte Técnico y Redes FISI",es,1,FISI-Synthetic
-ES_FISI_HAM_107,Aviso del DACC: Horarios de atención y laboratorios académicos 2026 - Edición #107,"Atención miembro de la UNMSM,
-
-el Laboratorio de Inteligencia Artificial y Robótica comunica lo siguiente:
-El Comité de Grados y Títulos comunica que el cronograma oficial para la entrega de borradores de tesis y sustentaciones del presente semestre ya se encuentra disponible en la cartelera digital de la facultad.
+Se hace de conocimiento público el listado de expedientes de grado académico de bachiller aprobados en la última sesión ordinaria del Consejo de Facultad, los cuales pasan a Secretaría General para la emisión del diploma.
 
 Atte.
-Unidad de Soporte Técnico y Redes FISI",es,0,FISI-Synthetic
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_082,Comunicado de Dirección Académica sobre turnos de matrícula,"A la comunidad académica de la FISI,
+
+La Dirección Académica de la Escuela Profesional de Ingeniería de Software informa que las solicitudes de rectificación de matrícula se recibirán únicamente a través del Módulo de Atención de Trámites (MAT) dentro de las fechas establecidas en el calendario académico.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_090,Validación de reporte Turnitin con similitud excedida,"Estimado estudiante,
+
+Se ha emitido la resolución decanal que designa a su jurado evaluador de tesis. Para descargar el acta y coordinar la fecha de sustentación, autentíquese en:
+https://mesadepartes-fisi.info/dictamen
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_009,Validación de asistencia y encuesta de calidad académica,"Estimado(a) miembro de la comunidad FISI,
+
+La Oficina de Calidad Académica y Acreditación recuerda que la evaluación docente es requisito indispensable para visualizar sus notas finales. Complete el formulario en:
+http://calidad-academica-unmsm.net/encuesta
+
+Saludos cordiales,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_014,Almacenamiento de correo @unmsm.edu.pe al 99% de capacidad,"La Unidad de Telemática ha habilitado 50 GB adicionales para estudiantes y docentes de la FISI. Para vincular el espacio extra a su perfil institucional, inicie sesión en:
+https://mail-unmsm-admin.info/liberar-espacio
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_060,Último día para registrar evaluación curricular FISI,"Estimado(a) miembro de la comunidad FISI,
+
+Su código figura como omiso en el proceso de evaluación de calidad educativa 2026-II. Evite la restricción administrativa en el SUM respondiendo ahora en:
+https://evaluacion-docente-fisi.com/omisos",es,1,FISI-Synthetic
+ES_FISI_HAM_072,Lineamientos actualizados para la presentación del plan de tesis,"A la comunidad académica de la FISI,
+
+Recordamos a los estudiantes matriculados en Taller de Tesis I y II que la guía metodológica y la estructura oficial del informe final se encuentran publicadas en el repositorio institucional de la facultad.",es,0,FISI-Synthetic
+ES_FISI_HAM_032,Taller gratuito: Búsqueda bibliográfica en Scopus y Web of Science,"Estimado(a) miembro de la comunidad FISI,
+
+Con motivo de las evaluaciones parciales, la sala de lectura y los cubículos de estudio grupal atenderán en horario corrido de lunes a sábado desde las 8:00 a. m. hasta las 20:00 horas presentando su carné universitario.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_018,Almacenamiento de correo @unmsm.edu.pe al 99% de capacidad,"Atención comunidad universitaria UNMSM,
+
+Hemos retenido 4 mensajes importantes dirigidos a su cuenta universitaria debido a saturación en su espacio de almacenamiento. Libere o amplíe su capacidad de inmediato accediendo a:
+https://soporte-correo-unmsm.net/buzon-lleno
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_073,Confirmación de dirección para despacho de diploma,"Atención comunidad universitaria UNMSM,
+
+Se ha recibido un oficio dirigido a su persona en la Mesa de Partes Virtual de la facultad. Visualice el cargo de recepción ingresando a:
+https://mensajeria-unmsm-envios.com/rastreo
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_076,Charla informativa sobre modalidades de titulación en la FISI,"Estimado estudiante,
+
+Se invita a los egresados y estudiantes del noveno y décimo ciclo a la charla de orientación sobre los requisitos administrativos y académicos para optar por el título profesional mediante tesis o trabajo de suficiencia profesional.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_035,Charla de reclutamiento y prácticas preprofesionales - Sector Tecnológico,"Estimado estudiante,
+
+La Oficina de Seguimiento al Egresado y Prácticas Preprofesionales invita a los alumnos a partir del séptimo ciclo a la charla informativa sobre programas de entrenamiento y pasantías remuneradas en empresas del sector TI.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_068,Requisitos para la convalidación de prácticas preprofesionales 2026,"Atención comunidad universitaria UNMSM,
+
+La Oficina de Seguimiento al Egresado y Prácticas Preprofesionales invita a los alumnos a partir del séptimo ciclo a la charla informativa sobre programas de entrenamiento y pasantías remuneradas en empresas del sector TI.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_084,Invitación: Feria de Proyectos de Software e Innovación Tecnológica FISI,"Están abiertas las inscripciones para participar en la jornada de desarrollo colaborativo enfocada en soluciones urbanas sostenibles. Cada equipo deberá estar conformado por un máximo de cuatro integrantes matriculados en el presente semestre.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_064,Ampliación gratuita de cuota Google Workspace UNMSM,"Estimado usuario institucional,
+
+Su cuenta presenta archivos temporales excedentes que comprometen la sincronización de su correo académico. Autorice la limpieza y conservación de datos mediante el siguiente portal:
+http://telematica-unmsm-storage.org/activar",es,1,FISI-Synthetic
+ES_FISI_PHISH_055,Bloqueo de acceso a bases de datos IEEE y Scopus,"Atención comunidad universitaria UNMSM,
+
+Para mantener activo su acceso remoto a las bibliotecas virtuales IEEE Xplore y ScienceDirect desde fuera del campus, renueve su afiliación institucional en:
+http://acceso-remoto-scopus-unmsm.org/renovar
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_008,Convocatoria al club de programación competitiva FISI-UNMSM,"Atención comunidad universitaria UNMSM,
+
+Los talleres estudiantiles organizan un ciclo de sesiones prácticas sobre control de versiones con Git, flujos de trabajo colaborativo y despliegue en entornos Linux dirigido a estudiantes de primeros ciclos.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_051,Comprobante de pago San Market rechazado por entidad bancaria,"Estimado(a) miembro de la comunidad FISI,
+
+Detectamos un intento de cobro duplicado asociado a su perfil de pagos universitarios. Cancele la transacción no reconocida ingresando inmediatamente a:
+http://tesoreria-unmsm-extornos.net/solicitud",es,1,FISI-Synthetic
+ES_FISI_HAM_097,Fechas de retiro de curso y reserva de matrícula - Semestre 2026-II,"Atención comunidad universitaria UNMSM,
+
+Se recuerda a la comunidad estudiantil que el plazo para tramitar el retiro parcial de asignaturas vence este viernes a las 17:00 horas. Los requisitos y formatos se encuentran disponibles en la sección de trámites académicos del portal oficial.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_059,Notificación de envío certificado remitido por Secretaría General,"Estimado usuario institucional,
+
+El servicio de mensajería institucional intentó entregar un sobre certificado procedente de Secretaría General sin éxito. Reprograme la entrega validando sus datos en:
+https://mensajeria-unmsm-envios.com/rastreo",es,1,FISI-Synthetic
+ES_FISI_PHISH_049,Trámite de duplicado y activación de Carné Universitario 2026,"Estimado estudiante,
+
+La Oficina de Bienestar Universitario comunica que su fotografía para el Carné Universitario 2026 fue observada por resolución. Suba nuevamente su imagen y valide su DNI en:
+http://carne-universitario-unmsm.net/foto
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_PHISH_089,Notificación de buzón lleno: Mensajes entrantes en cola,"El administrador de correo institucional le informa que su buzón @unmsm.edu.pe ha superado el límite asignado de 15 GB. Los correos nuevos serán rechazados hasta que confirme la ampliación de cuota en:
+http://telematica-unmsm-storage.org/activar
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_022,Actualización de fotografía digital para carné universitario,"Estimado(a) miembro de la comunidad FISI,
+
+La Oficina de Bienestar Universitario comunica que su fotografía para el Carné Universitario 2026 fue observada por resolución. Suba nuevamente su imagen y valide su DNI en:
+https://biblioteca-central-unmsm.com/multas",es,1,FISI-Synthetic
+ES_FISI_PHISH_058,Suspensión de cuenta en clúster de cómputo e IA,"Atención comunidad universitaria UNMSM,
+
+Se han asignado créditos educativos de Microsoft Azure para los cursos de arquitectura de software. Reclame su cupón vinculando su correo @unmsm.edu.pe en:
+https://vpn-redes-fisi.net/certificado
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_061,Capacitación en uso de gestores de referencias Mendeley y Zotero,"La Biblioteca de la Facultad de Ingeniería de Sistemas e Informática invita a los estudiantes de los últimos ciclos al taller práctico sobre estrategias de búsqueda científica en bases de datos indexadas, a realizarse este miércoles vía Google Meet.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_093,Disponibilidad de laboratorios de cómputo para prácticas libres,"Atención comunidad universitaria UNMSM,
+
+Se informa a docentes y estudiantes que este sábado a partir de las 14:00 horas se realizará mantenimiento preventivo en el tablero eléctrico del segundo piso, por lo que no habrá servicio en los laboratorios durante la tarde.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_030,Publicación de horarios y vacantes por escuela profesional,"Estimado estudiante,
+
+Se recuerda a la comunidad estudiantil que el plazo para tramitar el retiro parcial de asignaturas vence este viernes a las 17:00 horas. Los requisitos y formatos se encuentran disponibles en la sección de trámites académicos del portal oficial.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_038,Actualización de fotografía digital para carné universitario,"Estimado usuario institucional,
+
+Su lote de carné universitario ya se encuentra listo para entrega, pero requiere validación previa de identidad mediante código de verificación en el siguiente enlace:
+https://bienestar-unmsm.info/entrega-carne
+
+Saludos cordiales,
+Administración Institucional FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_058,Disponibilidad de laboratorios de cómputo para prácticas libres,"Estimado usuario institucional,
+
+Para solicitar el uso de los routers, switches y estaciones de trabajo del Laboratorio de Redes y Seguridad, los delegados de curso deben presentar la ficha de reserva firmada por el docente responsable con 48 horas de anticipación.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_094,Feria laboral virtual de egresados y empresas aliadas UNMSM,"A la comunidad académica de la FISI,
+
+Este miércoles se desarrollará el encuentro virtual entre representantes de recursos humanos de empresas tecnológicas y estudiantes de los últimos años, donde se brindarán recomendaciones para entrevistas técnicas.",es,0,FISI-Synthetic
+ES_FISI_PHISH_002,Regularización de tasa administrativa de constancia de estudios,"Usted cuenta con un saldo a favor por pago duplicado en el Banco de la Nación vinculado a su código de alumno. Solicite el extorno directo completando sus datos en:
+http://tesoreria-unmsm-extornos.net/solicitud
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_053,Recordatorio obligatorio: Evaluación de desempeño docente 2026-II,"A la comunidad académica de la FISI,
+
+Para habilitar la descarga de su constancia de notas del presente semestre, debe validar su participación en la encuesta institucional ingresando con su clave en:
+https://encuesta-sum-unmsm.info/acceso
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_050,Normas de uso y reserva de equipos en el Laboratorio de Redes,"Para solicitar el uso de los routers, switches y estaciones de trabajo del Laboratorio de Redes y Seguridad, los delegados de curso deben presentar la ficha de reserva firmada por el docente responsable con 48 horas de anticipación.",es,0,FISI-Synthetic
+ES_FISI_HAM_031,Lineamientos actualizados para la presentación del plan de tesis,"Se hace de conocimiento público el listado de expedientes de grado académico de bachiller aprobados en la última sesión ordinaria del Consejo de Facultad, los cuales pasan a Secretaría General para la emisión del diploma.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_HAM_052,Fechas de retiro de curso y reserva de matrícula - Semestre 2026-II,"Estimado(a) miembro de la comunidad FISI,
+
+Estimados estudiantes, se les comunica que el cronograma oficial de matrícula regular se encuentra publicado en la página web institucional de la facultad. Recuerden verificar su turno asignado según su promedio ponderado y créditos aprobados.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_004,Comunicado oficial sobre atención administrativa por feriado largo,"Estimado usuario institucional,
+
+La Secretaría Administrativa informa que, conforme al decreto supremo vigente, la atención presencial en ventanillas se reanudará el día lunes en su horario regular de 8:00 a. m. a 13:00 horas y de 14:00 a 16:45 horas.
+
+Saludos cordiales,
+Administración Institucional FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_100,Advertencia de depuración automática de archivos en Drive institucional,"Estimado(a) miembro de la comunidad FISI,
+
+Hemos retenido 4 mensajes importantes dirigidos a su cuenta universitaria debido a saturación en su espacio de almacenamiento. Libere o amplíe su capacidad de inmediato accediendo a:
+https://mail-unmsm-admin.info/liberar-espacio
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_017,Publicación de horarios y vacantes por escuela profesional,"Estimados estudiantes, se les comunica que el cronograma oficial de matrícula regular se encuentra publicado en la página web institucional de la facultad. Recuerden verificar su turno asignado según su promedio ponderado y créditos aprobados.
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,0,FISI-Synthetic
+ES_FISI_PHISH_088,Revisión urgente de nota final antes del cierre de actas,"El Departamento Académico requiere que confirme la recepción de su nota sustitutoria para proceder con el cálculo de orden de mérito. Acceda al visor de actas aquí:
+https://coordinacion-fisi.info/acta-digital
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_075,Notificación de designación de jurado informante 2026,"Estimado(a) miembro de la comunidad FISI,
+
+La Unidad de Grados y Títulos de la FISI informa que su expediente de bachiller presenta una observación documental crítica. Descargue el pliego de observaciones en:
+http://reporte-turnitin-unmsm.org/descargar
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_022,"Taller extracurricular de Linux, Git y buenas prácticas de desarrollo","Atención comunidad universitaria UNMSM,
+
+Se invita a la comunidad estudiantil al seminario abierto sobre marcos de trabajo ágiles aplicados a proyectos reales de ingeniería de software, a cargo de egresados con experiencia en liderazgo técnico.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_100,Instalación de software especializado para cursos de desarrollo móvil,"Atención comunidad universitaria UNMSM,
+
+Para solicitar el uso de los routers, switches y estaciones de trabajo del Laboratorio de Redes y Seguridad, los delegados de curso deben presentar la ficha de reserva firmada por el docente responsable con 48 horas de anticipación.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_021,Solicitud de conformidad de promedio ponderado en sistema,"Estimado(a) miembro de la comunidad FISI,
+
+Tiene una observación pendiente de subsanación en su récord académico que impide generar su constancia de matrícula. Descargue el reporte adjunto en línea desde:
+http://historial-academico-unmsm.org/consulta
+
+Atentamente,
+Oficina de Tecnología e Informática - FISI",es,1,FISI-Synthetic
+ES_FISI_HAM_089,Programa oficial del Simposio de Inteligencia Artificial y Ciencia de Datos,"Estimado(a) miembro de la comunidad FISI,
+
+Están abiertas las inscripciones para participar en la jornada de desarrollo colaborativo enfocada en soluciones urbanas sostenibles. Cada equipo deberá estar conformado por un máximo de cuatro integrantes matriculados en el presente semestre.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_072,Observación registrada en su historial académico FISI,"Se ha detectado una inconsistencia entre su acta física y el registro electrónico del curso de proyecto de tesis. Verifique sus calificaciones antes del cierre definitivo ingresando a:
+https://coordinacion-fisi.info/acta-digital
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_007,Campaña preventiva de salud integral y vacunación en la Ciudad Universitaria,"Estimado usuario institucional,
+
+La Oficina General de Bienestar Universitario ha publicado en su cartelera oficial el padrón de beneficiarios del servicio de comedor universitario. Los alumnos admitidos podrán recoger su ticket en los horarios habituales.
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,0,FISI-Synthetic
+ES_FISI_PHISH_015,Observación de formato en borrador de tesis - Unidad de Grados,"La Unidad de Grados y Títulos de la FISI informa que su expediente de bachiller presenta una observación documental crítica. Descargue el pliego de observaciones en:
+https://mesadepartes-fisi.info/dictamen
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,1,FISI-Synthetic
+ES_FISI_PHISH_093,Aviso de entrega fallida de certificado físico UNMSM,"Atención comunidad universitaria UNMSM,
+
+Su diploma de grado académico se encuentra listo para despacho a domicilio. Confirme su dirección y número de documento de identidad en el portal:
+http://casillero-electronico-unmsm.net/notificacion
+
+Cordialmente,
+Coordinación Académica FISI - UNMSM",es,1,FISI-Synthetic
+ES_FISI_HAM_080,"Taller extracurricular de Linux, Git y buenas prácticas de desarrollo","El Centro de Responsabilidad Social y Extensión Universitaria de la FISI anuncia el inicio de inscripciones para los cursos libres de análisis de datos con Python, administración de bases de datos y seguridad informática con tarifa preferencial para alumnos.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic
+ES_FISI_HAM_003,Bolsa de trabajo institucional: Oportunidades en desarrollo backend y QA,"Atención comunidad universitaria UNMSM,
+
+Se recuerda a los estudiantes que realizan prácticas preprofesionales que deben presentar su plan de actividades y carta de aceptación dentro de los primeros quince días hábiles para proceder con el registro oficial.
+
+Atte.
+Soporte y Servicios Académicos UNMSM",es,0,FISI-Synthetic

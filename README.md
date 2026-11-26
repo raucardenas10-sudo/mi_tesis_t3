@@ -1,12 +1,12 @@
 # 🛡️ Detección Híbrida Multilingüe de Phishing mediante Transformers y SVM (FISI-UNMSM)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
-[![Framework](https://img.shields.io/badge/PyTorch-INT8_Quantized-orange.svg)](https://pytorch.org/)
+[![Framework](https://img.shields.io/badge/ONNX_Runtime-INT8_Quantized-orange.svg)](https://onnxruntime.ai/)
 [![Model](https://img.shields.io/badge/XLM--RoBERTa-Base-green.svg)](https://huggingface.co/xlm-roberta-base)
 [![Classifier](https://img.shields.io/badge/SVM-Kernel_RBF-purple.svg)](https://scikit-learn.org/)
 [![License](https://img.shields.io/badge/License-UNMSM_Academic-lightgrey.svg)]()
 
-> **Proyecto de Tesis II — Avance PI 11 + PI 12 (Semana 11-12)**  
+> **Proyecto de Tesis II — Avance PI 14 (Análisis e Interpretación de Resultados)**  
 > **Escuela Profesional de Ingeniería de Sistemas — Grupo A (Aporte Conceptual / Teórico)**  
 > **Facultad de Ingeniería de Sistemas e Informática (FISI)**  
 > **Universidad Nacional Mayor de San Marcos (UNMSM)**  
@@ -15,11 +15,12 @@
 
 ## 📌 Datos de la Investigación
 
-* **Título de la Tesis:** Modelo híbrido multilingüe basado en XLM-RoBERTa y Máquinas de Vectores de Soporte para la detección de phishing en entornos universitarios.
-* **Tesista:** Quinto Pazce, Daniel
-* **Asesor de Tesis:** Mg. Daniel Quinto Pazce
-* **Sección de Clase:** G6 (2026-II)
-* **Comité Evaluador de Expertos (Juicio de Expertos):**
+- **Código de Tesis:** T3
+- **Título de la Tesis:** Modelo híbrido multilingüe basado en XLM-RoBERTa y Máquinas de Vectores de Soporte para la detección de phishing en entornos universitarios.
+- **Tesista:** Cárdenas Cacha, Aldair *(verificar nombres completos)*
+- **Asesor de Tesis:** Mg. Daniel Quinto Pazce
+- **Sección de Clase:** G6 (2026-II)
+- **Comité Evaluador de Expertos (Diseño de Validación):**
   1. **Dr. Cesar Augusto Angulo Calderon** (FISI – UNMSM, DACC)
   2. **Mg. Heddy Liliana Colca García** (FISI – UNMSM)
   3. **Ing. Gelber Christian Uscuchagua Flores** (FISI – UNMSM)
@@ -28,138 +29,164 @@
 
 ## 📋 Resumen de la Propuesta
 
-Esta investigación propone un pipeline híbrido para la clasificación predictiva de correos electrónicos de *phishing* e hipervínculos maliciosos en idioma español e inglés. El artefacto combina la potencia de representación semántica contextual de la red neuronal Transformer **XLM-RoBERTa** (vía vectorización del token de clasificación `[CLS]` cuantizado a precisión INT8) con la capacidad de separación no lineal de una **Máquina de Vectores de Soporte (SVM)** optimizada con Kernel RBF.
+Esta investigación propone un marco de transferencia *cross-lingual* *few-shot* para la detección temprana de correos electrónicos de *phishing* en español institucional. El artefacto combina la representación semántica contextual de **XLM-RoBERTa Base** (vía agregación **Mean Pooling** cuantizada a precisión **ONNX INT8**) con la separación no lineal de una **Máquina de Vectores de Soporte (SVM)** con Kernel RBF.
 
-El sistema resuelve la brecha de transferencia *cross-lingual* al adaptar conocimiento entrenado masivamente en inglés ($18,000$ muestras) hacia el dominio institucional en español con un volumen acotado de datos ($k = 250$ ejemplos sintéticos FISI).
+El sistema aprovecha un corpus real masivo en inglés (`18,000` registros de **CEAS-2008**) junto con un conjunto acotado de correos reales en español (`2,242` registros deduplicados de **SpaPhish v5** y **SpearPhishMX v2**), demostrando ganancias estadísticamente significativas en escenarios de escasez de datos locales ($k \in [50, 250]$, $p < 0.05$ en prueba exacta de McNemar) y consistencia *zero-shot* sobre el dominio universitario FISI-UNMSM ($n = 200$ correos aislados, $\text{F1-Phishing} = 0.9417$).
 
 ---
 
 ## 🏗️ Arquitectura del Pipeline Extremo a Extremo
 
 ```text
-+-------------------+      +---------------------------------+      +------------------------+
-| Correo Entrante   | ---> | Tokenización XLM-RoBERTa (INT8) | ---> | Extracción Embedding   |
-| (Asunto + Cuerpo) |      | (max_length = 128)              |      | Token [CLS] (768 dim)  |
-+-------------------+      +---------------------------------+      +------------------------+
-                                                                                |
-                                                                                v
-+-------------------+      +---------------------------------+      +------------------------+
-| Diagnóstico Final | <--- | Clasificación Supervisada       | <--- | Estandarización        |
-| (Phishing / HAM)  |      | SVM (Kernel RBF, C=1.0)         |      | StandardScaler         |
-+-------------------+      +---------------------------------+      +------------------------+
++-------------------+      +----------------------------------+      +------------------------+
+| Correo Entrante   | ---> | Tokenización XLM-RoBERTa (INT8)  | ---> | Extracción Embedding   |
+| (Asunto + Cuerpo) |      | (max_length = 128)               |      | Mean Pooling (768 dim) |
++-------------------+      +----------------------------------+      +------------------------+
+                                                                                 |
+                                                                                 v
++-------------------+      +----------------------------------+      +------------------------+
+| Diagnóstico Final | <--- | Clasificación Supervisada        | <--- | Estandarización        |
+| (Phishing / HAM)  |      | SVM (Kernel RBF, C=1.0)          |      | StandardScaler         |
++-------------------+      +----------------------------------+      +------------------------+
 
 ```
 
 ## 📊 Cuadros Comparativos de Evidencia Empírica
 
-### 1. Rendimiento Global del Modelo Seleccionado vs. Líneas Base (Conjunto Ciego)
+### 1. Benchmark de Clasificadores y Pooling en Prueba Ciega Real ($n = 600$)
 
-Evaluación realizada sobre una prueba ciega independiente de $600$ correos en español ($300$ Phishing / $300$ HAM) post-deduplicación global MD5.
+Evaluación sobre prueba ciega fija balanceada en español ($300$ Phishing / $300$ HAM provenientes de **SpaPhish v5** y **SpearPhishMX v2**) tras deduplicación exacta MD5 y control de casi-duplicados ($\cos < 0.80$).
 
-| Modelo / Estrategia | Datos de Entrenamiento | F1-Score | Precision (FP ↓) | Recall | ROC-AUC | Estado / Rol |
-| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Zero-Shot Real (Directo)** | 18,000 EN (0 ES) | 0.3339 | 0.3619 | 0.3496 | 0.3496 | Punto de partida sin adaptación |
-| **Línea Base A (TF-IDF + Reg. Logística)** | 1,400 ES (0 EN) | 0.9299 | 0.9544 | 0.9067 | 0.9727 | Baseline Monolingüe Clásico |
-| **Línea Base B (XLM-R + SVM Mono-idioma)** | 1,400 ES (0 EN) | 0.9273 | 0.9640 | 0.8933 | 0.9765 | Baseline Transformer Mono-ES |
-| **Propuesta Tesis (Cross-Lingual)** | **18,000 EN + 1,400 ES** | **0.9343** | **0.9712** | **0.9000** | **0.9756** | **Modelo Seleccionado (Mayor Precisión)** |
+| Modelo / Estrategia | Pooling | F1-Phishing | Macro-F1 | Precision | Recall | FPR | ROC-AUC | Estado / Rol |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **SVM (Kernel RBF)** | **Mean Pooling** | **0.8854** | **0.8759** | **0.8266** | **0.9533** | **0.2000** | **0.9733** | **Modelo Seleccionado** |
+| Regresión Logística | Mean Pooling | 0.8706 | 0.8570 | 0.8011 | 0.9533 | 0.2367 | 0.9518 | Baseline Lineal Denso |
+| Regresión Logística | Token `[CLS]` | 0.8627 | 0.8466 | 0.7879 | 0.9533 | 0.2567 | — | Estrategia `[CLS]` Descartada |
+| Random Forest | Mean Pooling | 0.8101 | 0.7645 | 0.6971 | 0.9667 | 0.4200 | 0.9524 | Baseline Ensamble |
+| Gaussian Naive Bayes | Mean Pooling | 0.5707 | 0.3896 | 0.4644 | 0.7400 | 0.8533 | 0.4215 | Baseline Probabilístico |
 
-### 2. Curva de Transferencia Few-Shot Cross-Lingual ($k$-Samples / 5 Semillas)
+### 2. Curva de Transferencia *Few-Shot* y Pruebas Estadísticas Pareadas (5 Semillas, $n = 600$)
 
-Evaluación multisemilla (semillas: `42, 123, 777, 999, 2024`) variando el número de muestras $k$ en español agregadas al entrenamiento base en inglés:
+Evaluación multisemilla (`42, 123, 777, 999, 2024`) comparando el entrenamiento **Cross-Lingual** (`18,000 EN + k ES`), **Mono-Español XLM-R** (`solo k ES`) y la **Línea Base Clásica TF-IDF + Regresión Logística** (`solo k ES`):
 
-| $k$-Samples en Español | Accuracy Promedio (%) | F1-Score Weighted Promedio (%) | Observación Metrológica |
-| :---: | :---: | :---: | :--- |
-| **$k = 0$ (Zero-Shot)** | $38.17\% \pm 0.00\%$ | $37.85\% \pm 0.00\%$ | Brecha severa de transferencia pura |
-| **$k = 50$** | $67.87\% \pm 2.77\%$ | $67.53\% \pm 2.77\%$ | Inicio de adaptación semántica |
-| **$k = 100$** | $82.67\% \pm 1.93\%$ | $82.52\% \pm 1.95\%$ | Incremento acelerado de efectividad |
-| **$k = 250$** | **$90.80\% \pm 0.45\%$** | **$90.78\% \pm 0.46\%$** | **Punto de Convergencia ($F1 \ge 90\%$)** |
-| **$k = 500$** | $92.80\% \pm 0.07\%$ | $92.79\% \pm 0.07\%$ | Zona de estabilidad asintótica |
-| **$k = 1000$** | $93.73\% \pm 0.43\%$ | $93.73\% \pm 0.43\%$ | Alto desempeño multilingüe |
-| **$k = 1400$** | $93.67\% \pm 0.00\%$ | $93.66\% \pm 0.00\%$ | Saturación del pool de entrenamiento |
+| $k$-Samples ES | Cross-Lingual F1 (%) | Mono-ES XLM-R F1 (%) | Mono-ES TF-IDF F1 (%) | McNemar $p$-val (Cross vs. Mono) | $\Delta\text{F1}$ Bootstrap IC 95% (Seed 42) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **$k = 0$ (Zero-Shot)** | $28.50\% \pm 0.00\%$ | N/A | N/A | Baseline 0-shot | Brecha sin adaptación local |
+| **$k = 50$** | **$73.82\% \pm 2.70\%$** | $70.09\% \pm 2.90\%$ | $66.67\% \pm 0.00\%$ | **$3.30 \times 10^{-6}$ (SÍ)** | $+2.57\text{ pp } [+0.58, +4.40]$ |
+| **$k = 100$** | **$79.33\% \pm 2.34\%$** | $75.19\% \pm 2.81\%$ | $66.79\% \pm 0.15\%$ | **$4.56 \times 10^{-3}$ (SÍ)** | $+1.90\text{ pp } [+0.48, +3.36]$ |
+| **$k = 150$** | **$81.31\% \pm 1.20\%$** | $78.17\% \pm 2.30\%$ | $67.89\% \pm 0.68\%$ | **$1.01 \times 10^{-5}$ (SÍ)** | $+3.66\text{ pp } [+1.99, +5.47]$ |
+| **$k = 200$** | **$81.36\% \pm 1.05\%$** | $79.54\% \pm 1.73\%$ | $68.77\% \pm 1.07\%$ | **$1.17 \times 10^{-4}$ (SÍ)** | $+3.13\text{ pp } [+1.45, +4.92]$ |
+| **$k = 250$** | **$81.95\% \pm 0.58\%$** | $80.56\% \pm 1.27\%$ | $70.71\% \pm 0.48\%$ | **$8.62 \times 10^{-4}$ (SÍ)** | $+2.73\text{ pp } [+1.05, +4.47]$ |
+| **$k = 500$** | $84.17\% \pm 1.00\%$ | $83.53\% \pm 1.36\%$ | $76.82\% \pm 0.15\%$ | $8.95 \times 10^{-2}$ (NO) | $+1.31\text{ pp } [+0.00, +2.79]$ |
+| **$k = 1000$** | $86.71\% \pm 0.56\%$ | $86.53\% \pm 0.81\%$ | $82.65\% \pm 0.73\%$ | $6.90 \times 10^{-1}$ (NO) | $-0.43\text{ pp } [-1.71, +0.94]$ |
+| **$k = 1500$** | $87.67\% \pm 0.95\%$ | $87.57\% \pm 0.86\%$ | $85.17\% \pm 0.89\%$ | $8.15 \times 10^{-1}$ (NO) | $+0.18\text{ pp } [-1.02, +1.39]$ |
+| **$k = 2242$ (Total)** | **$88.54\% \pm 0.00\%$** | $88.51\% \pm 0.00\%$ | $87.33\% \pm 0.00\%$ | $1.0000$ (NO) | $+0.03\text{ pp } [-1.25, +1.27]$ |
 
-### 3. Benchmarking de Latencia de Extremo a Extremo (RNF-01)
+### 3. Prueba de Consistencia Institucional *Zero-Shot* FISI-UNMSM ($n = 200$)
 
-Medición sobre $100$ ejecuciones individuales (sin *minibatches*) en procesador Intel Core i5-11400H @ 2.70GHz (CPU pura):
+Evaluación ciega sobre $200$ correos institucionales universitarios (`100` Phishing / `100` HAM, `76` plantillas base) mantenidos **100 % aislados fuera del entrenamiento** (0 muestras sintéticas vistas durante el ajuste):
 
-| Indicador Metrológico | Medición Inicial (App) | Escenario Base (FP32) | Escenario Optimizado (INT8 + max_len=128) | Meta RNF | Estado |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Mediana Latencia ($P_{50}$)** | ~404.84 ms | 130.23 ms | **44.55 ms** | $< 50\text{ ms}$ | **CUMPLE** |
-| **Percentil 95 ($P_{95}$)** | No reportado | 207.43 ms | **67.95 ms** | N/A | Evaluado |
-| **Latencia GUI Streamlit (Warm State)** | 400.00 ms (Cold) | N/A | **50 ms - 130 ms** | $< 300\text{ ms}$ | **JUSTIFICADA (Asíncrona)** |
+| Escenario de Evaluación | F1-Phishing | Macro-F1 | Precision | Recall | FPR | ROC-AUC | Matriz (`TP / FN / TN / FP`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Transferencia Real $\rightarrow$ FISI Zero-Shot** | **0.9417** | **0.9399** | **0.9151** | **0.9700** | **0.0900** | **0.9908** | `97 / 3 / 91 / 9` |
+
+### 4. Benchmarking de Latencia de Extremo a Extremo en CPU ($n = 100$)
+
+Medición individual correo por correo (`max_length = 128`, sin *minibatches*) en CPU con prueba no paramétrica de Mann-Whitney $U$:
+
+| Arquitectura | Media ± DE (ms) | Mediana $P_{50}$ | Percentil $P_{95}$ | Percentil $P_{99}$ | Meta RNF | Estado |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Línea Base A: TF-IDF + Reg. Logística | $1.40 \pm 1.03\text{ ms}$ | $1.16\text{ ms}$ | $3.08\text{ ms}$ | $5.76\text{ ms}$ | Referencia | Baseline Léxico |
+| Propuesta Base: XLM-R FP32 + Mean + SVM | $92.21 \pm 25.88\text{ ms}$ | $89.97\text{ ms}$ | $132.35\text{ ms}$ | $173.11\text{ ms}$ | $< 50\text{ ms}$ | Excede umbral |
+| **Propuesta Optimizada: XLM-R INT8 + Mean + SVM** | **$41.39 \pm 10.29\text{ ms}$** | **$40.35\text{ ms}$** | **$61.85\text{ ms}$** | **$69.96\text{ ms}$** | **$< 50\text{ ms}$** | **CUMPLE ($-55.15\%$, $p=5.03\times 10^{-31}$)** |
 
 ---
 
-### 2. Estructura del Repositorio
-
-Reemplaza todo el bloque de la estructura por esta versión limpia alineada a 4 espacios por nivel para que GitHub lo dibuje perfecto sin importar la traducción del navegador:
-
-```markdown
 ## 📁 Estructura del Repositorio
 
 ```text
 mi_tesis_t3/
 ├── data/
 │   ├── processed/
-│   │   └── corpus_unificado_20k.csv     # Corpus unificado deduplicado (20,000 registros)
+│   │   ├── corpus_unificado_limpio.csv              # Corpus real deduplicado (20,842 registros)
+│   │   ├── fisi_consistencia_test.csv               # Conjunto institucional FISI aislado (200 registros)
+│   │   ├── X_mean_limpio.npy                        # Embeddings Mean Pooling corpus real (20842 x 768)
+│   │   ├── X_cls_limpio.npy                         # Embeddings Token [CLS] corpus real (20842 x 768)
+│   │   ├── X_mean_fisi.npy                          # Embeddings Mean Pooling FISI (200 x 768)
+│   │   └── X_cls_fisi.npy                           # Embeddings Token [CLS] FISI (200 x 768)
 │   └── raw/
-│       ├── dataset_espanol_mendeley.csv # Dataset primario en español
-│       ├── dataset_ingles_28k.csv       # Dataset primario en inglés
-│       └── fisi_synthetic_200.csv       # Dataset sintético FISI (200 muestras)
+│       ├── dataset_ingles_28k.csv                   # Corpus CEAS-2008 en inglés
+│       ├── Spaphish dataset - DiB.csv               # SpaPhish v5 (DOI: 10.17632/hz2d6gz7pc.5)
+│       ├── SpearPhishMX_dataset_publico.csv         # SpearPhishMX v2 (DOI: 10.17632/h4bxjk84jb.2)
+│       └── fisi_synthetic_200.csv                   # Conjunto sintético FISI (200 muestras)
 ├── models/
-│   ├── clasificador_phishing.joblib     # Clasificador SVM (Kernel RBF)
-│   └── scaler.joblib                    # Normalizador StandardScaler
+│   ├── clasificador_phishing.joblib                 # Clasificador SVM (Kernel RBF, C=1.0)
+│   ├── scaler.joblib                                # Normalizador StandardScaler
+│   └── metadata_pipeline.json                       # Metadatos y métricas congeladas del modelo
 ├── reports/
-│   ├── curva_k_samples.png              # Gráfica de la curva de aprendizaje cross-lingual
-│   ├── curva_roc_auc.png                # Curva ROC-AUC comparativa
-│   └── resultados_curva_k.csv           # Resultados cuantitativos multisemilla
+│   ├── benchmark_modelos_limpio.csv                 # Benchmark de clasificadores y pooling (n=600)
+│   ├── consistencia_institucional_fisi.csv          # Resultados Zero-Shot institucional FISI (n=200)
+│   ├── resultados_curva_k_dos_brazos.csv            # Curva de aprendizaje few-shot (5 semillas)
+│   ├── pruebas_estadisticas_mcnemar_bootstrap.csv   # Pruebas McNemar exacto y Bootstrap IC 95%
+│   ├── auditoria_latencia_comparativa.csv           # Benchmark de latencia CPU (FP32 vs. INT8)
+│   ├── curva_roc_auc.png                            # Curvas ROC-AUC comparativas (n=600)
+│   ├── curva_k_dos_brazos.png                       # Gráfica de curva de aprendizaje de tres brazos
+│   └── comparativa_latencia_cpu.png                 # Gráfica comparativa de latencia end-to-end
 ├── scripts/
-│   ├── unificar_datasets.py             # ETL y deduplicación con Hashes MD5
-│   ├── generar_fisi_sintetico.py       # Generación de muestras sintéticas institucionales
-│   ├── extraer_embeddings.py            # Extracción de tensores [CLS] con XLM-RoBERTa
-│   ├── entrenar_pipeline.py             # Entrenamiento y evaluación del pipeline
-│   ├── auditoria_curva_k.py             # Benchmark multisemilla (5 seeds)
-│   ├── auditoria_crosslingual.py        # Comparativa contra Líneas Base Monolingües
-│   ├── auditoria_latencia_optimizada.py # Benchmarking de latencia en CPU (RNF-01)
-│   ├── auditoria_duplicados.py          # Verificación de unicidad del corpus
-│   └── auditoria_few_vs_zero.py         # Evaluación de brecha Zero-Shot
-├── app.py                               # Prototipo visual interactivo (Streamlit)
-├── requirements.txt                     # Dependencias exactas del proyecto
-├── .gitignore                           # Reglas de exclusión de Git
-└── README.md                            # Documentación principal
+│   ├── unificar_datasets.py                         # Paso 1: ETL, limpieza y deduplicación (cos < 0.80)
+│   ├── extraer_embeddings.py                        # Paso 2: Extracción vectorial con XLM-RoBERTa Base
+│   ├── entrenar_pipeline.py                         # Paso 3: Entrenamiento, benchmark y prueba FISI
+│   ├── auditoria_curva_k.py                         # Paso 4: Curva k, McNemar y Bootstrap pareado
+│   ├── auditoria_latencia_optimizada.py             # Paso 5: Cuantización ONNX INT8 y Mann-Whitney U
+│   └── generar_fisi_sintetico.py                    # Generación de muestras de consistencia FISI
+├── app.py                                           # Prototipo visual interactivo (Streamlit)
+├── requirements.txt                                 # Dependencias exactas del proyecto
+├── .gitignore                                       # Reglas de exclusión de Git
+└── README.md                                        # Documentación principal
 
 ```
 ## 🚀 Instrucciones para Reproducir el Proyecto
-```bash
-```
+
 ### 1. Clonar el repositorio e instalar dependencias
 ```bash
-git clone [https://github.com/TU_USUARIO/mi_tesis_t3.git](https://github.com/TU_USUARIO/mi_tesis_t3.git)
+git clone https://github.com/raucardenas10-sudo/mi_tesis_t3.git
 cd mi_tesis_t3
 python -m venv venv
-.\venv\Scripts\Activate.ps1   # En Windows PowerShell
+.\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-
 
 ```
 ### 2. Ejecutar auditorías de validación Auditoría de Curva Cross-Lingual
 ```bash
 
-- Auditoría de Curva Cross-Lingual ($k$-samples):
+# Paso 1: Limpieza, deduplicación (MD5 + cos < 0.80) y partición sin fuga
+python scripts/unificar_datasets.py
+
+# Paso 2: Extracción de embeddings (Mean Pooling y [CLS])
+python scripts/extraer_embeddings.py
+
+# Paso 3: Entrenamiento del modelo congelado y evaluación FISI Zero-Shot
+python scripts/entrenar_pipeline.py
+
+# Paso 4: Auditoría de Curva k-Samples + McNemar exacto + Bootstrap IC 95%
 python scripts/auditoria_curva_k.py
 
-- Benchmarking Metrológico de Latencia (100 Correos):
+# Paso 5: Auditoría de Latencia End-to-End en CPU (FP32 vs. ONNX INT8) + Mann-Whitney U
 python scripts/auditoria_latencia_optimizada.py
 
-- Evaluación Comparativa contra Líneas Base:
-python scripts/auditoria_crosslingual.py
-
--  Desplegar la Interfaz Gráfica Demostrativa
-streamlit run app.py
-
 ```
-### 3. Video Demostrativo
+### 3. Desplegar la interfaz gráfica demostrativa (Streamlit)
 ```bash
 Video Demostrativo
 Puedes visualizar la demostración en vivo del prototipo funcional, incluyendo la explicación técnica de las subsanaciones y la evaluación interactiva en tiempo real en la interfaz de Streamlit, en el siguiente enlace:
 
 🎥 Ver Video de Demostración del Prototipo en Google Drive(Nota: https://drive.google.com/file/d/1drTNcVc0jmHbe5qzodSNt57JXcnlXlYB/view?usp=sharing).
+```
+### 3. Video Demostrativo
+```bash
+
+Video Demostrativo
+Puedes visualizar la demostración en vivo del prototipo funcional, incluyendo la explicación técnica de las subsanaciones y la evaluación interactiva en tiempo real en la interfaz de Streamlit, en el siguiente enlace:
+
+🎥 Ver Video de Demostración del Prototipo en Google Drive(Nota: ).
+https://drive.google.com/file/d/1cY9r8q4lvO9CtHSWPdmMsXNqAtH7OzRI/view?usp=sharing

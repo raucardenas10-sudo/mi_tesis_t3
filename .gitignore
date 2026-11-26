@@ -12,9 +12,7 @@ __pycache__/
 # Archivos de datos pesados y matrices de embeddings (.npy)
 data/processed/*.npy
 *.npy
-
-# Modelos binarios serializados
-models/*.joblib
+*.onnx
 
 # Configuración de editores / IDEs
 .vscode/
