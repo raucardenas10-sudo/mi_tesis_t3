@@ -198,4 +198,4 @@ Video Demostrativo
 Puedes visualizar la demostración en vivo del prototipo funcional, incluyendo la explicación técnica de las subsanaciones y la evaluación interactiva en tiempo real en la interfaz de Streamlit, en el siguiente enlace:
 
 🎥 Ver Video de Demostración del Prototipo en Google Drive(Nota: ).
-https://drive.google.com/file/d/1cY9r8q4lvO9CtHSWPdmMsXNqAtH7OzRI/view?usp=sharing
+https://drive.google.com/file/d/1xufduZOMQ0b1H2ZBBjexdiyVFFdjzzm2/view?usp=sharing
