@@ -1,4 +1,4 @@
 Arquitectura,Media (ms),DE (ms),Mediana P50 (ms),P95 (ms),P99 (ms)
-Línea Base A: TF-IDF + Reg. Logística,1.4,1.03,1.16,3.08,5.76
-Propuesta Base: XLM-R FP32 + Mean + SVM,92.21,25.88,89.97,132.35,173.11
-Propuesta Optimizada: XLM-R INT8 + Mean + SVM,41.39,10.29,40.35,61.85,69.96
+Línea Base A: TF-IDF + Reg. Logística,1.36,0.78,1.13,3.07,4.77
+Propuesta Base: XLM-R FP32 + Mean + SVM,94.61,26.37,90.96,137.42,157.63
+Propuesta Optimizada: XLM-R INT8 + Mean + SVM,43.42,13.57,40.33,66.27,70.35
